@@ -2,54 +2,44 @@ import type { MetadataRoute } from 'next';
 
 export async function GET() {
   const baseUrl = 'https://www.aliantehomesforsale.com';
-  const currentDate = new Date().toISOString();
-
   const builderPages: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/builders`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/builders/lennar`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/dr-horton`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/tri-pointe`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/del-webb`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/toll-brothers`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/richmond-american`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/incentives`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
@@ -61,7 +51,6 @@ ${builderPages
   .map(
     (page) => `  <url>
     <loc>${page.url}</loc>
-    <lastmod>${page.lastModified}</lastmod>
     <changefreq>${page.changeFrequency}</changefreq>
     <priority>${page.priority}</priority>
   </url>`
