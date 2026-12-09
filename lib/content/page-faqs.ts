@@ -55,9 +55,9 @@ export const pageFaqs: Record<string, GuideFaq[]> = {
   ],
   '/builders/tri-pointe': [
     {
-      question: 'Is Tri Pointe building inside Aliante 89084?',
+      question: 'Does Tri Pointe build new homes inside Aliante 89084?',
       answer:
-        'As of December 8, 2026, Tri Pointe’s published Las Vegas map does not list an active community inside Aliante 89084. Kyle Pointe and Citrine (near Skye Canyon) are the northwest collections shoppers usually mean. Confirm the live map before you tour. Call (702) 500-1332.',
+        'As of December 8, 2026, Tri Pointe’s published Las Vegas map does not list an active community inside Aliante 89084. Kyle Pointe and Citrine (near Skye Canyon) are the northwest collections shoppers usually mean. For new homes inside Aliante, start with <a href="/builders/lennar" class="text-blue-600 hover:underline font-semibold">Lennar</a> or <a href="/homes-for-sale" class="text-blue-600 hover:underline font-semibold">Aliante MLS listings</a>. Confirm the live map before you tour. Call (702) 500-1332.',
     },
     {
       question: 'Should I still tour Tri Pointe if I want Aliante?',
@@ -65,9 +65,9 @@ export const pageFaqs: Record<string, GuideFaq[]> = {
         'Yes if you want a side-by-side on price, lot, and commute. I represent you — not the builder — and will compare those models with <a href="/homes-for-sale" class="text-blue-600 hover:underline font-semibold">Aliante MLS listings</a> and <a href="/builders/lennar" class="text-blue-600 hover:underline font-semibold">Lennar in 89084</a>.',
     },
     {
-      question: 'Who pays my buyer’s agent on a Tri Pointe purchase?',
+      question: 'Can I still use a buyer’s agent for Tri Pointe Homes Las Vegas?',
       answer:
-        'Confirm the fee in writing before the first model tour. Builder desks and MLS resales handle compensation differently. Call (702) 500-1332 and I will put the agreement on file.',
+        'Yes. Register with Dr. Jan Duffy before you tour so representation is documented. Call (702) 500-1332. On participating sales, the builder pays the cooperating fee from its marketing budget. Confirm the fee arrangement in writing before you tour.',
     },
   ],
   '/gated-communities': [
