@@ -1,5 +1,6 @@
 import { headers } from 'next/headers';
 import { breadcrumbListSchema, breadcrumbsForPath } from '../../lib/breadcrumbs';
+import { safeJsonLd } from '../../lib/safe-json-ld';
 
 /**
  * Server-rendered BreadcrumbList JSON-LD so crawlers that skip client JS still see crumbs.
@@ -28,7 +29,7 @@ export default async function BreadcrumbSchema() {
     <script
       type="application/ld+json"
       id="breadcrumb-list-schema"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      dangerouslySetInnerHTML={{ __html: safeJsonLd(schema) }}
     />
   );
 }

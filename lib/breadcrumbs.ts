@@ -44,6 +44,9 @@ export type BreadcrumbItem = {
   url: string;
 };
 
+/** Path segments allowed in crumbs — blocks XSS payloads in unknown routes / 404s. */
+const SAFE_SEGMENT = /^[a-z0-9][a-z0-9-]{0,80}$/i;
+
 export function segmentLabel(segment: string): string {
   return (
     SEGMENT_LABELS[segment] ??
@@ -58,7 +61,20 @@ export function segmentLabel(segment: string): string {
 export function breadcrumbsForPath(pathname: string): BreadcrumbItem[] {
   if (!pathname || pathname === '/') return [];
 
-  const pathSegments = pathname.split('/').filter(Boolean);
+  const pathSegments = pathname
+    .split('/')
+    .filter(Boolean)
+    .map((segment) => {
+      try {
+        return decodeURIComponent(segment);
+      } catch {
+        return segment;
+      }
+    })
+    .filter((segment) => SAFE_SEGMENT.test(segment));
+
+  if (pathSegments.length === 0) return [];
+
   return [
     { name: 'Home', url: '/' },
     ...pathSegments.map((segment, index) => ({

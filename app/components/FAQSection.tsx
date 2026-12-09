@@ -1,4 +1,5 @@
 import { headingMatchedImage } from '../../lib/content/section-photos';
+import { safeJsonLd } from '../../lib/safe-json-ld';
 import HeadingPhoto from './HeadingPhoto';
 
 interface FAQItem {
@@ -41,7 +42,7 @@ export default function FAQSection({ title, faqs }: FAQSectionProps) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(faqSchema) }}
       />
 
       <section className="py-16 md:py-24 px-4 bg-[var(--lux-stone)]">
