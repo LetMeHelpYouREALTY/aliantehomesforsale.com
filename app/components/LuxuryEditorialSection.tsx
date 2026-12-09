@@ -60,7 +60,9 @@ export default function LuxuryEditorialSection({
           {heading}
         </HeadingTag>
         {lead ? (
-          <p className={`text-lg sm:text-xl leading-relaxed max-w-3xl mb-8 ${leadColor}`}>{lead}</p>
+          <p className={`speakable text-lg sm:text-xl leading-relaxed max-w-3xl mb-8 ${leadColor}`}>
+            {lead}
+          </p>
         ) : null}
         {image ? (
           <HeadingPhoto

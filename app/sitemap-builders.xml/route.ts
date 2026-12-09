@@ -5,16 +5,19 @@ export async function GET() {
   const builderPages: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/builders`,
+      lastModified: new Date('2026-12-09T00:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/builders/lennar`,
+      lastModified: new Date('2026-12-09T00:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/dr-horton`,
+      lastModified: new Date('2026-12-09T00:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.7,
     },
@@ -26,21 +29,25 @@ export async function GET() {
     },
     {
       url: `${baseUrl}/builders/del-webb`,
+      lastModified: new Date('2026-12-09T00:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/toll-brothers`,
+      lastModified: new Date('2026-11-20T00:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/richmond-american`,
+      lastModified: new Date('2026-11-20T00:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/builders/incentives`,
+      lastModified: new Date('2026-12-08T00:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.8,
     },

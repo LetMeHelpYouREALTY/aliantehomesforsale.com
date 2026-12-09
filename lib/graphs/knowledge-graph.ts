@@ -58,6 +58,13 @@ export function buildKnowledgeGraph() {
     '@id': graphIds.localBusiness,
     name: siteConfig.siteName,
     url: siteConfig.siteUrl,
+    // No aggregateRating / self-serving Review — Google ineligible for LocalBusiness stars.
+    logo: {
+      '@type': 'ImageObject',
+      url: absoluteImageUrl(ogImage),
+      width: 1200,
+      height: 630,
+    },
     image: [
       absoluteImageUrl(ogImage),
       absoluteImageUrl(siteImages.officeNap),
