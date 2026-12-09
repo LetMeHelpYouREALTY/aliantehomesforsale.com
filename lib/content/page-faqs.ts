@@ -2,6 +2,99 @@ import { builderGuides } from './builder-guides';
 import { type GuideFaq, neighborhoodGuides } from './neighborhood-guides';
 
 export const pageFaqs: Record<string, GuideFaq[]> = {
+  '/': [
+    {
+      question: 'Which Aliante neighborhoods can I tour in ZIP 89084?',
+      answer:
+        '<a href="/neighborhoods/desert-willows" class="text-[var(--lux-navy)] hover:underline font-semibold">Desert Willows</a> and <a href="/neighborhoods/paseos" class="text-[var(--lux-navy)] hover:underline font-semibold">The Paseos</a> are open-access villages with parks and community pools. <a href="/neighborhoods/prominence" class="text-[var(--lux-navy)] hover:underline font-semibold">The Prominence</a> and <a href="/neighborhoods/club-aliante" class="text-[var(--lux-navy)] hover:underline font-semibold">Club Aliante</a> are gated. Confirm live MLS prices before you offer.',
+    },
+    {
+      question: 'How do I confirm new-construction prices near Aliante?',
+      answer:
+        'Confirm live inventory and incentive sheets with <a href="/builders/lennar" class="text-[var(--lux-navy)] hover:underline font-semibold">Lennar</a>, <a href="/builders/dr-horton" class="text-[var(--lux-navy)] hover:underline font-semibold">D.R. Horton</a>, and <a href="/builders/del-webb" class="text-[var(--lux-navy)] hover:underline font-semibold">Del Webb</a>. I will not publish a stale dollar amount. Check the <a href="/builders/incentives" class="text-[var(--lux-navy)] hover:underline font-semibold">Builder Incentives</a> page or call (702) 500-1332.',
+    },
+    {
+      question: 'What is Sun City Aliante and what are the occupancy rules?',
+      answer:
+        '<a href="/sun-city-aliante" class="text-[var(--lux-navy)] hover:underline font-semibold">Sun City Aliante</a> is a Del Webb 55+ community inside ZIP 89084 — not Ardiente (89081). At least one resident must be 55 or older (HOPA age restriction). Amenities include fitness, pools, clubs, and nearby <a href="/golf-homes" class="text-[var(--lux-navy)] hover:underline font-semibold">Aliante Golf Club</a>. Confirm live MLS before you offer.',
+    },
+    {
+      question: 'Are there gated communities in Aliante?',
+      answer:
+        'Yes. Gated villages inside the Aliante master plan include <a href="/neighborhoods/prominence" class="text-[var(--lux-navy)] hover:underline font-semibold">The Prominence</a> and <a href="/neighborhoods/club-aliante" class="text-[var(--lux-navy)] hover:underline font-semibold">Club Aliante</a>. Browse <a href="/gated-communities" class="text-[var(--lux-navy)] hover:underline font-semibold">gated communities</a> and confirm live MLS listings rather than a stale count.',
+    },
+    {
+      question: 'How often are MLS listings updated on this site?',
+      answer:
+        '<a href="/homes-for-sale" class="text-[var(--lux-navy)] hover:underline font-semibold">MLS listings</a> refresh about every 15 minutes from the Las Vegas MLS feed. Inventory changes daily — use <a href="/search" class="text-[var(--lux-navy)] hover:underline font-semibold">advanced search</a> or call (702) 500-1332 for current addresses.',
+    },
+    {
+      question: 'What are current home prices in Aliante?',
+      answer:
+        'I will not quote a stale median in this answer. Confirm live prices on the MLS widgets and the <a href="/market-report" class="text-[var(--lux-navy)] hover:underline font-semibold">Aliante market report</a>. Villages range from open-access homes in <a href="/neighborhoods/paseos" class="text-[var(--lux-navy)] hover:underline font-semibold">The Paseos</a> to gated lots in <a href="/neighborhoods/prominence" class="text-[var(--lux-navy)] hover:underline font-semibold">The Prominence</a>.',
+    },
+    {
+      question: 'Does working with Dr. Jan Duffy cost me anything as a buyer?',
+      answer:
+        'Buyer representation is typically at no extra cost to you on participating sales — the seller or builder pays the cooperating fee from its marketing budget. Confirm the fee arrangement in writing before you tour. <a href="/contact" class="text-[var(--lux-navy)] hover:underline font-semibold">Contact me</a> so representation is documented.',
+    },
+    {
+      question: 'What is Dr. Jan Duffy’s focus in Aliante real estate?',
+      answer:
+        'I have been licensed since 2008 · 35 years in Las Vegas and specialize in Aliante and North Las Vegas 89084. I represent buyers and sellers on Club Aliante, gated villages, Sun City Aliante, and Tule Springs new construction. Read more <a href="/about" class="text-[var(--lux-navy)] hover:underline font-semibold">about my work</a>.',
+    },
+  ],
+  '/about': [
+    {
+      question: 'Who is Dr. Jan Duffy?',
+      answer:
+        'Dr. Jan Duffy is a licensed Nevada real estate professional, licensed since 2008 · 35 years in Las Vegas, specializing in Aliante and North Las Vegas 89084. She represents buyers and sellers on Club Aliante, gated villages, Sun City Aliante, and Tule Springs new construction.',
+    },
+    {
+      question: 'What areas do you serve?',
+      answer:
+        'Aliante and North Las Vegas, Nevada — including Sun City Aliante, The Prominence, Desert Willows, Club Aliante, The Paseos, nearby Tule Springs, and new construction in ZIP 89084 and adjacent streets.',
+    },
+    {
+      question: 'Why work with a local Aliante expert?',
+      answer:
+        'A local agent knows builder incentive sheets, village HOAs, and live MLS comps. I help buyers negotiate and document representation before model tours, and I help sellers price from neighborhood comps — not a valley-wide average.',
+    },
+  ],
+  '/contact': [
+    {
+      question: 'How do I contact the Aliante real estate team?',
+      answer:
+        'Call (702) 500-1332, email DrDuffy@AlianteHomesForSale.com, or visit our office at 2590 Nature Park Drive, Suite 275, North Las Vegas, NV 89084. Office hours are Mon–Fri 8:00 AM – 7:00 PM and Sat–Sun 9:00 AM – 6:00 PM.',
+    },
+    {
+      question: 'Is there a cost for buyer representation?',
+      answer:
+        'Buyer representation is typically at no extra cost to you on participating sales — the seller or builder pays the cooperating fee from its marketing budget. Confirm the fee arrangement in writing before you tour.',
+    },
+    {
+      question: 'How quickly can I get a response?',
+      answer:
+        'Call (702) 500-1332 for the fastest reply on a specific listing. I return messages during office hours and will not publish a same-day or two-hour response promise.',
+    },
+  ],
+  '/property-management': [
+    {
+      question: 'Who handles Aliante property management and HOA billing?',
+      answer:
+        'Aliante Master Association has been managed by FirstService Residential since 2003. Their North Las Vegas office is at 2590 Nature Park Drive, Suite 100. Dr. Jan Duffy’s real estate office is Suite 275 in the same building. Call FirstService for HOA and community management. Call (702) 500-1332 to buy or sell a home.',
+    },
+    {
+      question: 'Do you manage rental homes in Aliante?',
+      answer:
+        'No. This site is for buying and selling Aliante real estate, not tenant screening or rent collection. If you want to purchase instead of rent, start with <a href="/homes-for-sale" class="text-[var(--lux-navy)] hover:underline font-semibold">Aliante homes for sale</a>.',
+    },
+    {
+      question: 'Can you help me sell a rental I already own in Aliante?',
+      answer:
+        'Yes. That is a listing, not property management. Use the <a href="/seller-checklist" class="text-[var(--lux-navy)] hover:underline font-semibold">seller checklist</a> or request a <a href="/home-valuation" class="text-[var(--lux-navy)] hover:underline font-semibold">home valuation</a>.',
+    },
+  ],
   '/neighborhoods': [
     {
       question: 'Which Aliante villages are gated?',

@@ -103,6 +103,7 @@ export function buildKnowledgeGraph() {
       ...siteConfig.neighborhoods.map((n) => ({ '@id': graphIds.neighborhood(n.slug) })),
     ],
     hasMap: siteConfig.maps.placeUrl,
+    ...(siteConfig.sameAs.length > 0 ? { sameAs: [...siteConfig.sameAs] } : {}),
     photo: gbpPhotoStrip.map((photo, index) => ({
       '@type': 'ImageObject',
       '@id': `${siteConfig.siteUrl}/#gbp-photo-${index + 1}`,

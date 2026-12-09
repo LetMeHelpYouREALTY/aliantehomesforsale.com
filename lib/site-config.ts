@@ -133,10 +133,12 @@ export const siteConfig = {
     'Lennar homes Aliante',
     'D.R. Horton Tule Springs',
   ],
-  /** Verified / brand profiles only — empty slots omitted from schema */
+  /** Verified / brand profiles only — empty slots omitted from schema. No invented GBP Place ID. */
   sameAs: [
     'https://www.aliantehomesforsale.com',
     'https://calendly.com/drjanduffy',
+    'https://www.linkedin.com/in/drjanduffy',
+    'https://www.bhhsnv.com/real-estate-agent/4986/dr-jan-duffy',
     'https://www.google.com/maps/search/?api=1&query=2590+Nature+Park+Drive+Suite+275,+North+Las+Vegas,+NV+89084',
   ] as string[],
   /**
