@@ -26,8 +26,8 @@ export default function Neighborhoods() {
       <main className="neighborhoods-page">
         {/* Hero Section */}
         <NeighborhoodsHero
-          title="Aliante Neighborhoods | Club Aliante, Sun City, Gated — 89084"
-          subtitle="Villages inside the Aliante master plan, North Las Vegas ZIP 89084. Call (702) 500-1332."
+          title="Aliante neighborhoods — gated, golf, and 55+ villages"
+          subtitle="Club Aliante, Sun City Aliante, The Prominence, Desert Willows, The Paseos, and nearby Tule Springs. Call (702) 500-1332."
           image={pageHero('/neighborhoods')}
         />
 

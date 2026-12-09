@@ -27,8 +27,8 @@ export default function ClubAliante() {
       />
       <main>
         <NeighborhoodsHero
-          title="Club Aliante Homes for Sale | Gated Golf Village, North Las Vegas"
-          subtitle="Gated village next to Aliante Golf Club in ZIP 89084. Call (702) 500-1332 to tour live listings."
+          title="Club Aliante — gated golf village in Aliante 89084"
+          subtitle="All-ages controlled access next to the city-owned Aliante Golf Club. Call (702) 500-1332 to tour live listings."
           image={pageHero('/neighborhoods/club-aliante')}
         />
         <NeighborhoodDetailContent village="club-aliante" />

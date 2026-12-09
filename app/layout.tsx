@@ -1,7 +1,7 @@
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Cormorant_Garamond, Source_Sans_3 } from 'next/font/google';
 import Script from 'next/script';
 import { ogImage } from '../lib/content/site-images';
 import { siteConfig } from '../lib/site-config';
@@ -16,16 +16,18 @@ import GoogleAnalytics from './components/GoogleAnalytics';
 import PerformanceMonitor from './components/PerformanceMonitor';
 import RealScoutSearchSectionLayout from './components/RealScoutSearchSectionLayout';
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
+const display = Cormorant_Garamond({
+  variable: '--font-display',
   subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
   display: 'swap',
   preload: true,
 });
 
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
+const sans = Source_Sans_3({
+  variable: '--font-sans',
   subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
   display: 'swap',
   preload: true,
 });
@@ -110,7 +112,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         ) : null}
         <link rel="stylesheet" href={siteConfig.calendly.styleSrc} />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body className={`${display.variable} ${sans.variable} antialiased`}>
         {/* Skip link: WCAG 2.2 / keyboard users (focus visible) */}
         <a
           href="#main-content"

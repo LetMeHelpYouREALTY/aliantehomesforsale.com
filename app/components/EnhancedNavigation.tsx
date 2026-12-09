@@ -42,25 +42,27 @@ export default function EnhancedNavigation() {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 right-0 z-50 bg-white transition-all duration-300 ${
-          isScrolled ? 'shadow-lg py-2' : 'py-4'
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b ${
+          isScrolled
+            ? 'bg-[var(--lux-ink)]/95 backdrop-blur-md border-white/10 py-2'
+            : 'bg-[var(--lux-ink)] border-transparent py-4'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center">
             {/* Logo/Brand */}
-            <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
+            <Link href="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
               <AgentPhoto
                 size={isScrolled ? 40 : 48}
-                className="flex-shrink-0 shadow-sm"
+                className="flex-shrink-0 ring-1 ring-white/30"
                 priority
               />
               <span className="flex flex-col">
-                <span className="text-xl md:text-2xl font-bold" style={{ color: '#1a365d' }}>
+                <span className="lux-display text-2xl md:text-3xl font-semibold text-white leading-none">
                   Aliante Las Vegas
                 </span>
-                <span className="text-xs md:text-sm text-gray-600 font-medium hidden sm:block">
-                  Homes by Dr. Jan Duffy | Licensed Since 2008
+                <span className="text-[10px] md:text-xs tracking-[0.18em] uppercase text-[var(--lux-champagne)] font-medium hidden sm:block mt-1">
+                  Dr. Jan Duffy · Since 2008
                 </span>
               </span>
             </Link>
@@ -70,7 +72,7 @@ export default function EnhancedNavigation() {
               <Link
                 href="/homes-for-sale"
                 className="text-base font-medium transition-colors hover:border-b-2 pb-1"
-                style={{ color: '#1a365d', borderColor: '#2c5aa0' }}
+                style={{ color: '#ffffff', borderColor: '#b8956c' }}
                 onMouseEnter={() => setActiveDropdown(null)}
               >
                 Homes for Sale
@@ -87,7 +89,7 @@ export default function EnhancedNavigation() {
                   aria-haspopup="true"
                   aria-expanded={activeDropdown === 'construction'}
                   className="text-base font-medium transition-colors hover:border-b-2 pb-1 flex items-center gap-1"
-                  style={{ color: '#1a365d', borderColor: '#2c5aa0' }}
+                  style={{ color: '#ffffff', borderColor: '#b8956c' }}
                   onClick={() =>
                     setActiveDropdown(activeDropdown === 'construction' ? null : 'construction')
                   }
@@ -107,37 +109,37 @@ export default function EnhancedNavigation() {
                   <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-200 py-2">
                     <Link
                       href="/new-construction"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Overview
                     </Link>
                     <Link
                       href="/builders/lennar"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Lennar
                     </Link>
                     <Link
                       href="/builders/dr-horton"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       D.R. Horton
                     </Link>
                     <Link
                       href="/builders/tri-pointe"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Tri Pointe (Luxury)
                     </Link>
                     <Link
                       href="/builders/del-webb"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Del Webb (55+)
                     </Link>
                     <Link
                       href="/builders/incentives"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-semibold"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors font-semibold"
                     >
                       Builder Incentives
                     </Link>
@@ -156,7 +158,7 @@ export default function EnhancedNavigation() {
                   aria-haspopup="true"
                   aria-expanded={activeDropdown === 'neighborhoods'}
                   className="text-base font-medium transition-colors hover:border-b-2 pb-1 flex items-center gap-1"
-                  style={{ color: '#1a365d', borderColor: '#2c5aa0' }}
+                  style={{ color: '#ffffff', borderColor: '#b8956c' }}
                   onClick={() =>
                     setActiveDropdown(activeDropdown === 'neighborhoods' ? null : 'neighborhoods')
                   }
@@ -176,49 +178,49 @@ export default function EnhancedNavigation() {
                   <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-200 py-2">
                     <Link
                       href="/neighborhoods"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       All Neighborhoods
                     </Link>
                     <Link
                       href="/neighborhoods/prominence"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       The Prominence
                     </Link>
                     <Link
                       href="/neighborhoods/club-aliante"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Club Aliante (Golf)
                     </Link>
                     <Link
                       href="/neighborhoods/desert-willows"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Desert Willows
                     </Link>
                     <Link
                       href="/neighborhoods/paseos"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       The Paseos
                     </Link>
                     <Link
                       href="/sun-city-aliante"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Sun City (55+)
                     </Link>
                     <Link
                       href="/gated-communities"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors"
                     >
                       Gated Communities
                     </Link>
                     <Link
                       href="/neighborhoods/compare"
-                      className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-semibold"
+                      className="block px-4 py-2 text-gray-700 hover:bg-[var(--lux-mist)] hover:text-[var(--lux-ink)] transition-colors font-semibold"
                     >
                       Compare Neighborhoods
                     </Link>
@@ -229,7 +231,7 @@ export default function EnhancedNavigation() {
               <Link
                 href="/market-report"
                 className="text-base font-medium transition-colors hover:border-b-2 pb-1"
-                style={{ color: '#1a365d', borderColor: '#2c5aa0' }}
+                style={{ color: '#ffffff', borderColor: '#b8956c' }}
                 onMouseEnter={() => setActiveDropdown(null)}
               >
                 Market Report
@@ -238,7 +240,7 @@ export default function EnhancedNavigation() {
               <Link
                 href="/about"
                 className="text-base font-medium transition-colors hover:border-b-2 pb-1"
-                style={{ color: '#1a365d', borderColor: '#2c5aa0' }}
+                style={{ color: '#ffffff', borderColor: '#b8956c' }}
                 onMouseEnter={() => setActiveDropdown(null)}
               >
                 About
@@ -247,7 +249,7 @@ export default function EnhancedNavigation() {
               <Link
                 href="/contact"
                 className="text-base font-medium transition-colors hover:border-b-2 pb-1"
-                style={{ color: '#1a365d', borderColor: '#2c5aa0' }}
+                style={{ color: '#ffffff', borderColor: '#b8956c' }}
                 onMouseEnter={() => setActiveDropdown(null)}
               >
                 Contact
@@ -259,7 +261,7 @@ export default function EnhancedNavigation() {
               <a
                 href={`tel:${siteConfig.phoneTel}`}
                 className="text-lg font-semibold flex items-center gap-2 transition-colors"
-                style={{ color: '#1a365d' }}
+                style={{ color: '#ffffff' }}
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -275,7 +277,7 @@ export default function EnhancedNavigation() {
               <Link
                 href="/search"
                 className="px-6 py-2.5 rounded-lg font-semibold text-white transition-all transform hover:scale-105 hover:shadow-lg"
-                style={{ backgroundColor: '#ed8936' }}
+                style={{ backgroundColor: '#b8956c', color: '#0b1628' }}
               >
                 Search Properties
               </Link>
@@ -285,7 +287,7 @@ export default function EnhancedNavigation() {
             <button
               type="button"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="lg:hidden p-2 rounded-md hover:bg-gray-100 transition-colors"
+              className="lg:hidden p-2 rounded-md hover:bg-white/10 transition-colors"
               aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-nav-panel"
@@ -293,7 +295,7 @@ export default function EnhancedNavigation() {
               {isMenuOpen ? (
                 <svg
                   className="w-6 h-6"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#ffffff' }}
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -308,7 +310,7 @@ export default function EnhancedNavigation() {
               ) : (
                 <svg
                   className="w-6 h-6"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#ffffff' }}
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -351,7 +353,7 @@ export default function EnhancedNavigation() {
               >
                 <svg
                   className="w-6 h-6"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#0b1628' }}
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -372,7 +374,7 @@ export default function EnhancedNavigation() {
               >
                 <AgentPhoto size={56} className="flex-shrink-0" />
                 <span className="flex flex-col">
-                  <span className="font-bold" style={{ color: '#1a365d' }}>
+                  <span className="font-bold" style={{ color: '#0b1628' }}>
                     Dr. Jan Duffy
                   </span>
                   <span className="text-sm text-gray-600">Aliante real estate expert</span>
@@ -383,7 +385,7 @@ export default function EnhancedNavigation() {
               <a
                 href={`tel:${siteConfig.phoneTel}`}
                 className="block w-full px-6 py-3 rounded-lg font-bold text-white text-center mb-6 transition-all"
-                style={{ backgroundColor: '#ed8936' }}
+                style={{ backgroundColor: '#b8956c', color: '#0b1628' }}
               >
                 Call {siteConfig.phone}
               </a>
@@ -393,7 +395,7 @@ export default function EnhancedNavigation() {
                 <Link
                   href="/homes-for-sale"
                   className="block py-3 px-4 rounded-md font-medium transition-colors"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#0b1628' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Homes for Sale
@@ -401,7 +403,7 @@ export default function EnhancedNavigation() {
                 <Link
                   href="/new-construction"
                   className="block py-3 px-4 rounded-md font-medium transition-colors"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#0b1628' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   New Construction
@@ -423,7 +425,7 @@ export default function EnhancedNavigation() {
                 <Link
                   href="/neighborhoods"
                   className="block py-3 px-4 rounded-md font-medium transition-colors"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#0b1628' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Neighborhoods
@@ -473,7 +475,7 @@ export default function EnhancedNavigation() {
                 <Link
                   href="/market-report"
                   className="block py-3 px-4 rounded-md font-medium transition-colors"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#0b1628' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Market Report
@@ -481,7 +483,7 @@ export default function EnhancedNavigation() {
                 <Link
                   href="/about"
                   className="block py-3 px-4 rounded-md font-medium transition-colors"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#0b1628' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   About Us
@@ -489,7 +491,7 @@ export default function EnhancedNavigation() {
                 <Link
                   href="/contact"
                   className="block py-3 px-4 rounded-md font-medium transition-colors"
-                  style={{ color: '#1a365d' }}
+                  style={{ color: '#0b1628' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Contact
@@ -497,7 +499,7 @@ export default function EnhancedNavigation() {
                 <Link
                   href="/search"
                   className="block py-3 px-4 rounded-md font-semibold text-white text-center mt-4"
-                  style={{ backgroundColor: '#2c5aa0' }}
+                  style={{ backgroundColor: '#b8956c', color: '#0b1628' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Search Properties

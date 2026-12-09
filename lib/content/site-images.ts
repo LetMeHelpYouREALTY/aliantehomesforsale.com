@@ -18,16 +18,16 @@ export const ogImage: SiteImage = {
 };
 
 const homeSlide1 = img(
-  'home-1.jpg',
-  'Aliante North Las Vegas homes for sale along a desert residential street'
+  'luxury-hero-aliante-dusk.jpg',
+  'Dusk over Aliante North Las Vegas homes along a desert master-planned street in ZIP 89084'
 );
 const homeSlide2 = img(
-  'home-2.jpg',
-  'Gated luxury community entrance in Aliante, North Las Vegas 89084'
+  'luxury-h2-gated-entrance.jpg',
+  'Guard-gated luxury village entrance in Aliante, North Las Vegas 89084'
 );
 const homeSlide3 = img(
-  'home-3.jpg',
-  'Golf-course home overlooking a fairway in Aliante, North Las Vegas'
+  'luxury-h2-golf-fairway.jpg',
+  'Golf-course home overlooking an Aliante fairway in North Las Vegas 89084'
 );
 
 export const homeHeroSlides: readonly [SiteImage, SiteImage, SiteImage] = [
@@ -51,19 +51,41 @@ export const siteImages = {
     'search.jpg',
     'Aerial view of Aliante North Las Vegas residential streets for MLS search'
   ),
-  golf: img('golf.jpg', 'Golf-course homes near Club Aliante in North Las Vegas 89084'),
+  golf: img(
+    'luxury-h2-golf-fairway.jpg',
+    'Golf-course homes near Club Aliante in North Las Vegas 89084'
+  ),
   golfFairway: img(
-    'golf-fairway-h2.jpg',
+    'luxury-h2-golf-fairway.jpg',
     'Fairway lot next to Aliante Golf Club in North Las Vegas 89084'
   ),
-  gated: img('gated.jpg', 'Gated community entrance in Aliante, North Las Vegas'),
+  gated: img(
+    'luxury-h2-gated-entrance.jpg',
+    'Gated community entrance in Aliante, North Las Vegas'
+  ),
   gatedGate: img(
-    'gated-gate.jpg',
+    'luxury-h2-gated-entrance.jpg',
     'Controlled-access gate at an Aliante village in North Las Vegas 89084'
   ),
   neighborhoods: img(
-    'neighborhoods.jpg',
+    'luxury-h2-masterplan-aerial.jpg',
     'Aliante neighborhoods in North Las Vegas 89084 master-planned streets'
+  ),
+  luxuryHero: img(
+    'luxury-hero-aliante-dusk.jpg',
+    'Luxury Aliante North Las Vegas streetscape at dusk in ZIP 89084'
+  ),
+  luxuryNaturePark: img(
+    'luxury-h2-nature-park.jpg',
+    'Aliante Nature Discovery Park lake and waterfall in North Las Vegas 89084'
+  ),
+  luxuryInterior: img(
+    'luxury-h3-interior-living.jpg',
+    'Staged luxury living room in an Aliante North Las Vegas 89084 home'
+  ),
+  luxuryMasterplan: img(
+    'luxury-h2-masterplan-aerial.jpg',
+    'Aerial twilight view of the Aliante master plan in North Las Vegas 89084'
   ),
   prominence: img(
     'prominence.jpg',
@@ -375,14 +397,14 @@ export const siteImages = {
 /** Hero photo for each public pathname (matches that page’s H1). */
 export const pageHeroByPath: Record<string, SiteImage> = {
   '/': homeSlide1,
-  '/homes-for-sale': siteImages.homesForSale,
+  '/homes-for-sale': siteImages.luxuryHero,
   '/search': siteImages.search,
   '/golf-homes': siteImages.golf,
   '/gated-communities': siteImages.gated,
-  '/neighborhoods': siteImages.neighborhoods,
+  '/neighborhoods': siteImages.luxuryMasterplan,
   '/neighborhoods/prominence': siteImages.prominence,
   '/neighborhoods/desert-willows': siteImages.desertWillows,
-  '/neighborhoods/club-aliante': siteImages.clubAliante,
+  '/neighborhoods/club-aliante': siteImages.golf,
   '/neighborhoods/paseos': siteImages.paseos,
   '/neighborhoods/tule-springs': siteImages.tuleSprings,
   '/neighborhoods/sun-city': siteImages.sunCity,

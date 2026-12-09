@@ -9,22 +9,33 @@ type HeadingPhotoProps = {
   priority?: boolean;
 };
 
-/** H2/H3 section photo — heading-matched, lazy-loaded below the fold. */
+/** H2/H3 section photo — full-bleed edge treatment, no floating card chrome. */
 export default function HeadingPhoto({ image, caption, priority = false }: HeadingPhotoProps) {
   return (
-    <figure className="mb-8 overflow-hidden rounded-2xl shadow-md border border-gray-100">
-      <MediaImage
-        src={image.src}
-        alt={image.alt}
-        width={1600}
-        height={900}
-        sizes="(max-width: 1024px) 100vw, 1024px"
-        priority={priority}
-        quality={80}
-        className="w-full h-auto object-cover aspect-video"
-      />
+    <figure className="mb-10 -mx-4 sm:mx-0 overflow-hidden">
+      <div className="relative aspect-[16/9] sm:aspect-[21/9] overflow-hidden">
+        <MediaImage
+          src={image.src}
+          alt={image.alt}
+          width={1600}
+          height={900}
+          sizes="(max-width: 1024px) 100vw, 1024px"
+          priority={priority}
+          quality={80}
+          className="w-full h-full object-cover"
+        />
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background: 'linear-gradient(to top, rgba(11,22,40,0.18) 0%, transparent 40%)',
+          }}
+          aria-hidden
+        />
+      </div>
       {caption ? (
-        <figcaption className="px-4 py-3 text-sm text-gray-600 bg-gray-50">{caption}</figcaption>
+        <figcaption className="px-4 sm:px-0 pt-3 text-sm tracking-wide text-[var(--lux-slate)]">
+          {caption}
+        </figcaption>
       ) : null}
     </figure>
   );
