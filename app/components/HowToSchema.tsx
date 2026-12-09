@@ -1,4 +1,5 @@
 import { graphIds } from '../../lib/graphs/ids';
+import { safeJsonLd } from '../../lib/safe-json-ld';
 
 interface HowToStep {
   name: string;
@@ -31,7 +32,7 @@ export default function HowToSchema({ name, description, steps }: HowToSchemaPro
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
+      dangerouslySetInnerHTML={{ __html: safeJsonLd(howToSchema) }}
     />
   );
 }

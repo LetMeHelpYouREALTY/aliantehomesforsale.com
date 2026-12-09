@@ -1,4 +1,5 @@
 import { graphIds } from '../../lib/graphs/ids';
+import { safeJsonLd } from '../../lib/safe-json-ld';
 import { type SiteNeighborhood, siteConfig } from '../../lib/site-config';
 
 interface NeighborhoodPlaceSchemaProps {
@@ -37,7 +38,7 @@ export default function NeighborhoodPlaceSchema({
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(placeSchema) }}
+      dangerouslySetInnerHTML={{ __html: safeJsonLd(placeSchema) }}
     />
   );
 }

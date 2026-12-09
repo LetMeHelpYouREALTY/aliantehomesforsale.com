@@ -6,6 +6,7 @@ import Script from 'next/script';
 import { ogImage } from '../lib/content/site-images';
 import { siteConfig } from '../lib/site-config';
 import './globals.css';
+import BreadcrumbSchema from './components/BreadcrumbSchema';
 import Breadcrumbs from './components/Breadcrumbs';
 import CalendlyPageSection from './components/CalendlyPageSection';
 import CalendlyPopupWidget from './components/CalendlyPopupWidget';
@@ -131,6 +132,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         {/* Knowledge + Content + Agent graphs (SEO / AEO / GEO) */}
         <EntityGraphSchema />
+        <BreadcrumbSchema />
 
         <EnhancedNavigation />
         <Breadcrumbs />

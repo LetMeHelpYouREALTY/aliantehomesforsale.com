@@ -1,16 +1,22 @@
 export async function GET() {
   const baseUrl = 'https://www.aliantehomesforsale.com';
+  // lastmod hints for GSC — bump when child sitemap content changes
+  const children = [
+    { loc: `${baseUrl}/sitemap.xml`, lastmod: '2026-12-09' },
+    { loc: `${baseUrl}/sitemap-builders.xml`, lastmod: '2026-12-09' },
+    { loc: `${baseUrl}/sitemap-neighborhoods.xml`, lastmod: '2026-12-09' },
+  ] as const;
+
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>${baseUrl}/sitemap.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>${baseUrl}/sitemap-builders.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>${baseUrl}/sitemap-neighborhoods.xml</loc>
-  </sitemap>
+${children
+  .map(
+    (child) => `  <sitemap>
+    <loc>${child.loc}</loc>
+    <lastmod>${child.lastmod}</lastmod>
+  </sitemap>`
+  )
+  .join('\n')}
 </sitemapindex>`;
 
   return new Response(xml, {

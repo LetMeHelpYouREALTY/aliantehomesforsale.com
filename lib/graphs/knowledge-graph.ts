@@ -58,6 +58,13 @@ export function buildKnowledgeGraph() {
     '@id': graphIds.localBusiness,
     name: siteConfig.siteName,
     url: siteConfig.siteUrl,
+    // No aggregateRating / self-serving Review — Google ineligible for LocalBusiness stars.
+    logo: {
+      '@type': 'ImageObject',
+      url: absoluteImageUrl(ogImage),
+      width: 1200,
+      height: 630,
+    },
     image: [
       absoluteImageUrl(ogImage),
       absoluteImageUrl(siteImages.officeNap),
@@ -96,6 +103,7 @@ export function buildKnowledgeGraph() {
       ...siteConfig.neighborhoods.map((n) => ({ '@id': graphIds.neighborhood(n.slug) })),
     ],
     hasMap: siteConfig.maps.placeUrl,
+    ...(siteConfig.sameAs.length > 0 ? { sameAs: [...siteConfig.sameAs] } : {}),
     photo: gbpPhotoStrip.map((photo, index) => ({
       '@type': 'ImageObject',
       '@id': `${siteConfig.siteUrl}/#gbp-photo-${index + 1}`,

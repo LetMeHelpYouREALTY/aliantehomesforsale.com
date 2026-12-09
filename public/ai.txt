@@ -1,0 +1,10 @@
+# AI / answer-engine crawl policy for aliantehomesforsale.com
+# Prefer /llms.txt for entity facts, NAP, and citeable @id anchors.
+
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+Sitemap: https://www.aliantehomesforsale.com/sitemap-index.xml
+Llms: https://www.aliantehomesforsale.com/llms.txt

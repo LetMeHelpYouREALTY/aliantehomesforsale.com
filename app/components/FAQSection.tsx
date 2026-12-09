@@ -1,4 +1,5 @@
 import { headingMatchedImage } from '../../lib/content/section-photos';
+import { safeJsonLd } from '../../lib/safe-json-ld';
 import HeadingPhoto from './HeadingPhoto';
 
 interface FAQItem {
@@ -18,8 +19,12 @@ function plainText(html: string): string {
     .trim();
 }
 
+/**
+ * Visible FAQ + FAQPage JSON-LD (plain-text answers).
+ * FAQ rich results are no longer shown in Google Search (removed mid-2026), but
+ * FAQ blocks still help AEO/GEO answer extraction and on-page clarity.
+ */
 export default function FAQSection({ title, faqs }: FAQSectionProps) {
-  // Generate FAQ Schema for Google rich results
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -35,18 +40,17 @@ export default function FAQSection({ title, faqs }: FAQSectionProps) {
 
   return (
     <>
-      {/* FAQ Schema */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(faqSchema) }}
       />
 
-      <section className="py-16 px-4 bg-white">
+      <section className="py-16 md:py-24 px-4 bg-[var(--lux-stone)]">
         <div className="max-w-4xl mx-auto">
-          <h2
-            className="text-3xl sm:text-4xl font-bold mb-8 text-center"
-            style={{ color: '#1a365d' }}
-          >
+          <p className="text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-[var(--lux-champagne-deep)] mb-4 text-center">
+            FAQ · Aliante 89084
+          </p>
+          <h2 className="lux-display text-3xl sm:text-4xl md:text-5xl text-[var(--lux-ink)] mb-8 text-center">
             {title}
           </h2>
           <HeadingPhoto
@@ -54,22 +58,20 @@ export default function FAQSection({ title, faqs }: FAQSectionProps) {
             caption="Typical Aliante 89084 questions — answers from Suite 275, North Las Vegas"
           />
 
-          <div className="space-y-6">
-            {faqs.map((faq, index) => (
+          <div className="space-y-4">
+            {faqs.map((faq) => (
               <details
-                key={index}
-                className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors cursor-pointer group"
+                key={faq.question}
+                className="border border-[var(--lux-mist)] bg-white p-6 group"
               >
-                <summary
-                  className="font-bold text-lg list-none flex justify-between items-center"
-                  style={{ color: '#2c5aa0' }}
-                >
-                  <span>{faq.question}</span>
+                <summary className="lux-display text-xl list-none flex justify-between items-center gap-4 cursor-pointer text-[var(--lux-ink)]">
+                  <span className="speakable">{faq.question}</span>
                   <svg
-                    className="w-5 h-5 transition-transform group-open:rotate-180"
+                    className="w-5 h-5 shrink-0 transition-transform group-open:rotate-180 text-[var(--lux-champagne-deep)]"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
+                    aria-hidden
                   >
                     <path
                       strokeLinecap="round"
@@ -80,7 +82,7 @@ export default function FAQSection({ title, faqs }: FAQSectionProps) {
                   </svg>
                 </summary>
                 <div
-                  className="mt-4 text-gray-700 leading-relaxed"
+                  className="mt-4 text-[var(--lux-slate)] leading-relaxed speakable lux-editorial"
                   dangerouslySetInnerHTML={{ __html: faq.answer }}
                 />
               </details>
