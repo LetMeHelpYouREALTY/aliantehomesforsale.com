@@ -57,7 +57,17 @@ export const pageFaqs: Record<string, GuideFaq[]> = {
     {
       question: 'Is Tri Pointe building inside Aliante 89084?',
       answer:
-        'Current Tri Pointe collections shoppers ask about are northwest Las Vegas (Kyle Pointe, Citrine), not inside Aliante. Confirm the live map. Call (702) 500-1332.',
+        'As of December 8, 2026, Tri Pointe’s published Las Vegas map does not list an active community inside Aliante 89084. Kyle Pointe and Citrine (near Skye Canyon) are the northwest collections shoppers usually mean. Confirm the live map before you tour. Call (702) 500-1332.',
+    },
+    {
+      question: 'Should I still tour Tri Pointe if I want Aliante?',
+      answer:
+        'Yes if you want a side-by-side on price, lot, and commute. I represent you — not the builder — and will compare those models with <a href="/homes-for-sale" class="text-blue-600 hover:underline font-semibold">Aliante MLS listings</a> and <a href="/builders/lennar" class="text-blue-600 hover:underline font-semibold">Lennar in 89084</a>.',
+    },
+    {
+      question: 'Who pays my buyer’s agent on a Tri Pointe purchase?',
+      answer:
+        'Confirm the fee in writing before the first model tour. Builder desks and MLS resales handle compensation differently. Call (702) 500-1332 and I will put the agreement on file.',
     },
   ],
   '/gated-communities': [
@@ -187,12 +197,17 @@ export const pageFaqs: Record<string, GuideFaq[]> = {
     {
       question: 'Does this include taxes, insurance, and HOA?',
       answer:
-        'The estimator is principal and interest from the rate your lender quoted. Confirm property tax, insurance, and HOA separately. I am not a lender.',
+        'The estimator is principal and interest from the rate your lender quoted. Aliante master-plan homes often stack village HOA on top of the master association — confirm both. Property tax and insurance are separate. I am not a lender.',
     },
     {
       question: 'Can you get me a loan?',
       answer:
         'No. I am a realtor. I can introduce licensed lenders. Compare at least two written quotes. Call (702) 500-1332.',
+    },
+    {
+      question: 'How should I use this with Aliante new construction?',
+      answer:
+        'Run the payment on the price and rate the builder desk quoted, then compare with a third-party lender quote. Builder buydowns change the first-year payment only — confirm the permanent rate. See <a href="/builders/incentives" class="text-blue-600 hover:underline font-semibold">builder incentives</a>.',
     },
   ],
   '/investment-analysis': [

@@ -169,6 +169,37 @@ const nextConfig: NextConfig = {
         destination: '/',
         permanent: true,
       },
+      {
+        source: '/index.html',
+        destination: '/',
+        permanent: true,
+      },
+      // Common mistypes / legacy paths that show up as GSC 404s
+      {
+        source: '/mortgage',
+        destination: '/mortgage-calculator',
+        permanent: true,
+      },
+      {
+        source: '/calculator',
+        destination: '/mortgage-calculator',
+        permanent: true,
+      },
+      {
+        source: '/builders/tripointe',
+        destination: '/builders/tri-pointe',
+        permanent: true,
+      },
+      {
+        source: '/builders/tri-pointe-homes',
+        destination: '/builders/tri-pointe',
+        permanent: true,
+      },
+      {
+        source: '/sun-city',
+        destination: '/sun-city-aliante',
+        permanent: true,
+      },
       // Consolidate duplicate Sun City URLs onto the stronger slug
       {
         source: '/neighborhoods/sun-city',

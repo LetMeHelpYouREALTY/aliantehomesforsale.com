@@ -26,7 +26,8 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
       },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
+    // Index lists main + builders + neighborhoods; avoids GSC only seeing one child.
+    sitemap: `${baseUrl}/sitemap-index.xml`,
     host: baseUrl,
   };
 }
