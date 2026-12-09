@@ -9,7 +9,7 @@ type HubLink = {
 const DEFAULT_LINKS: HubLink[] = [
   {
     href: '/homes-for-sale',
-    anchor: 'Aliante Las Vegas homes for sale',
+    anchor: 'Homes for sale Aliante Las Vegas',
     blurb: 'Live MLS listings in North Las Vegas 89084',
   },
   {

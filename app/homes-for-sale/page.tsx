@@ -10,12 +10,12 @@ import PropertyCategories from '../components/PropertyCategories';
 import RealScoutSearchSection from '../components/RealScoutSearchSection';
 
 export const metadata = pageMetadata({
-  title: 'Aliante Las Vegas Homes for Sale | Live MLS in ZIP 89084',
+  title: 'Homes for Sale Aliante Las Vegas | Live MLS in ZIP 89084',
   description:
-    'Aliante Las Vegas homes for sale on live MLS — not a stale portal scrape. Club Aliante, gated villages, golf lots, Sun City 55+. Updates about every 15 minutes. Call (702) 500-1332.',
+    'Homes for sale Aliante Las Vegas — live MLS for Club Aliante, gated villages, golf lots, and Sun City 55+. Not a portal scrape. Updates about every 15 minutes. Call (702) 500-1332.',
   path: '/homes-for-sale',
   keywords:
-    'aliante las vegas homes, aliante homes for sale, aliante las vegas, north las vegas 89084 mls, sun city aliante',
+    'homes for sale aliante las vegas, aliante las vegas homes for sale, aliante homes for sale, aliante las vegas, sun city aliante',
 });
 
 export default function HomesForSale() {

@@ -224,6 +224,11 @@ export const pageFaqs: Record<string, GuideFaq[]> = {
   ],
   '/homes-for-sale': [
     {
+      question: 'Where do I browse homes for sale Aliante Las Vegas?',
+      answer:
+        'This page is the live MLS view for homes for sale Aliante Las Vegas / North Las Vegas 89084. Filter villages below, or call (702) 500-1332 for an address that just hit the market.',
+    },
+    {
       question: 'Are these the same listings I see on Zillow for Aliante Las Vegas?',
       answer:
         'Addresses often overlap, but timing differs. This page pulls Las Vegas MLS through RealScout and refreshes about every 15 minutes. Confirm status here or by phone before you write an offer. Call (702) 500-1332.',
