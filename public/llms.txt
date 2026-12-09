@@ -29,10 +29,11 @@
 - Investment property analysis
 
 ## Primary pages
-- [Homes for Sale](https://www.aliantehomesforsale.com/homes-for-sale): Live MLS search of Aliante listings.
+- [Homes for Sale](https://www.aliantehomesforsale.com/homes-for-sale): Homes for sale Aliante Las Vegas — live MLS (not a portal scrape).
 - [Neighborhoods](https://www.aliantehomesforsale.com/neighborhoods): Guide to every Aliante community.
-- [New Construction](https://www.aliantehomesforsale.com/new-construction): Builder comparison and incentives.
-- [Sun City Aliante](https://www.aliantehomesforsale.com/sun-city-aliante): 55+ active adult community specialist page.
+- [New Construction](https://www.aliantehomesforsale.com/new-construction): New homes for sale in Aliante Las Vegas — buyer agency for builders.
+- [Sun City Aliante](https://www.aliantehomesforsale.com/sun-city-aliante): Sun City Aliante 55+ Del Webb specialist page.
+- [Property management](https://www.aliantehomesforsale.com/property-management): Clarifies Aliante homes for rent vs buy/sell (HOA is Suite 100).
 - [Market Report](https://www.aliantehomesforsale.com/market-report): Aliante pricing and inventory trends.
 - [Home Valuation](https://www.aliantehomesforsale.com/home-valuation): Free CMA request.
 - [Buyer Guide](https://www.aliantehomesforsale.com/buyer-guide): First-time buyer guidance.

@@ -10,9 +10,9 @@ import PageFAQ from '../components/PageFAQ';
 import SunCityContent from '../components/SunCityContent';
 
 export const metadata = pageMetadata({
-  title: 'Sun City Aliante Homes for Sale | Del Webb 55+ North Las Vegas',
+  title: 'Sun City Aliante | Homes for Sale · Del Webb 55+ North Las Vegas',
   description:
-    'Sun City Aliante homes for sale in North Las Vegas 89084. Del Webb 55+ active adult — not Ardiente (89081). Live MLS + buyer/seller help. Call (702) 500-1332.',
+    'Sun City Aliante in North Las Vegas 89084 — Del Webb 55+ homes for sale and resale on live MLS. Not Ardiente (89081). Call (702) 500-1332.',
   path: '/sun-city-aliante',
   keywords:
     'sun city aliante, sun city aliante homes for sale, sun city aliante north las vegas, del webb sun city aliante, 55+ homes aliante',

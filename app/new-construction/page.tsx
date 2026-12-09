@@ -3,7 +3,9 @@ import { pageHero } from '../../lib/content/site-images';
 import { pageMetadata } from '../../lib/seo-utils';
 import BuilderComparison from '../components/BuilderComparison';
 import ConstructionProcess from '../components/ConstructionProcess';
+import ContextualLinks from '../components/ContextualLinks';
 import HowToSchema from '../components/HowToSchema';
+import HubLinkBand from '../components/HubLinkBand';
 import NewConstructionCTA from '../components/NewConstructionCTA';
 import NewConstructionFAQ from '../components/NewConstructionFAQ';
 import NewConstructionHero from '../components/NewConstructionHero';
@@ -13,12 +15,12 @@ import WhyNewConstruction from '../components/WhyNewConstruction';
 import WhyWorkWithUs from '../components/WhyWorkWithUs';
 
 export const metadata = pageMetadata({
-  title: 'New-Construction Buyer Agency in Aliante | North Las Vegas',
+  title: 'New Homes for Sale in Aliante Las Vegas | Buyer Agency 89084',
   description:
-    'Independent new-construction buyer’s agent in Aliante and Tule Springs. Lennar, D.R. Horton, Del Webb. Confirm live incentives. Call (702) 500-1332.',
+    'New homes for sale in Aliante, Las Vegas / North Las Vegas 89084. Independent buyer’s agent for Lennar, D.R. Horton, Del Webb. Confirm live incentives. Call (702) 500-1332.',
   path: '/new-construction',
   keywords:
-    'north las vegas home builders, new construction Aliante, Aliante new homes, Lennar Aliante, DR Horton Tule Springs',
+    'new homes for sale in aliante las vegas, aliante new homes, north las vegas home builders, lennar aliante, del webb sun city aliante',
 });
 
 export default function NewConstruction() {
@@ -34,8 +36,8 @@ export default function NewConstruction() {
       />
       <main className="new-construction-page">
         <NewConstructionHero
-          title="New-Construction Buyer Agency in Aliante, North Las Vegas 89084"
-          subtitle="Independent representation with Lennar, D.R. Horton, Del Webb, and nearby Tule Springs builders. Call (702) 500-1332."
+          title="New homes for sale in Aliante Las Vegas — buyer agency in 89084"
+          subtitle="Independent representation for new construction with Lennar, D.R. Horton, Del Webb, and nearby Tule Springs. Call (702) 500-1332."
           filterHeading="Filter Aliante and Tule Springs new construction"
           image={pageHero('/new-construction')}
         />
@@ -48,6 +50,8 @@ export default function NewConstruction() {
           subheading="Independent buyer agency. Confirm live inventory and incentive sheets."
         />
         <WhyWorkWithUs />
+        <ContextualLinks variant="builders" />
+        <HubLinkBand heading="Related Aliante searches people also ask" />
         <NewConstructionFAQ />
         <NewConstructionCTA />
       </main>

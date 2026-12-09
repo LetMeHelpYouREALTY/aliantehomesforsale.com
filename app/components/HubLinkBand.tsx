@@ -9,13 +9,23 @@ type HubLink = {
 const DEFAULT_LINKS: HubLink[] = [
   {
     href: '/homes-for-sale',
-    anchor: 'Aliante homes for sale',
+    anchor: 'Homes for sale Aliante Las Vegas',
     blurb: 'Live MLS listings in North Las Vegas 89084',
+  },
+  {
+    href: '/new-construction',
+    anchor: 'New homes for sale in Aliante Las Vegas',
+    blurb: 'Independent buyer agency for builder contracts',
+  },
+  {
+    href: '/sun-city-aliante',
+    anchor: 'Sun City Aliante',
+    blurb: 'Del Webb 55+ homes inside ZIP 89084',
   },
   {
     href: '/neighborhoods',
     anchor: 'Aliante neighborhoods guide',
-    blurb: 'Club Aliante, Prominence, Desert Willows, Sun City',
+    blurb: 'Club Aliante, Prominence, Desert Willows, Paseos',
   },
   {
     href: '/builders',
@@ -23,19 +33,9 @@ const DEFAULT_LINKS: HubLink[] = [
     blurb: 'Lennar, D.R. Horton, and Del Webb compared',
   },
   {
-    href: '/gated-communities',
-    anchor: 'Gated communities in Aliante',
-    blurb: 'Controlled-access villages with live inventory',
-  },
-  {
-    href: '/sun-city-aliante',
-    anchor: 'Sun City Aliante homes for sale',
-    blurb: 'Del Webb 55+ inside ZIP 89084',
-  },
-  {
-    href: '/market-report',
-    anchor: 'Aliante real estate market report',
-    blurb: 'MLS trends for villages and new construction',
+    href: '/property-management',
+    anchor: 'Aliante homes for rent?',
+    blurb: 'We sell homes — HOA management is Suite 100 next door',
   },
 ];
 

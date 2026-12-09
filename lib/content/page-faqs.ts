@@ -43,6 +43,31 @@ export const pageFaqs: Record<string, GuideFaq[]> = {
       answer:
         'I have been licensed since 2008 · 35 years in Las Vegas and specialize in Aliante and North Las Vegas 89084. I represent buyers and sellers on Club Aliante, gated villages, Sun City Aliante, and Tule Springs new construction. Read more <a href="/about" class="text-[var(--lux-navy)] hover:underline font-semibold">about my work</a>.',
     },
+    {
+      question: 'Where do I find new homes for sale in Aliante Las Vegas?',
+      answer:
+        'Start with <a href="/new-construction" class="text-[var(--lux-navy)] hover:underline font-semibold">new homes for sale in Aliante Las Vegas</a> for buyer agency on builder contracts, or browse <a href="/homes-for-sale" class="text-[var(--lux-navy)] hover:underline font-semibold">Aliante Las Vegas homes for sale</a> on live MLS for resale and specs. Call (702) 500-1332.',
+    },
+    {
+      question: 'Do you list Aliante homes for rent?',
+      answer:
+        'No. This site is for buying and selling Aliante homes, not rentals. <a href="/property-management" class="text-[var(--lux-navy)] hover:underline font-semibold">Aliante property management</a> for the master HOA is FirstService Residential in Suite 100. To purchase instead, use <a href="/homes-for-sale" class="text-[var(--lux-navy)] hover:underline font-semibold">Aliante homes for sale</a>.',
+    },
+    {
+      question: 'Is Aliante the same as Centennial Hills?',
+      answer:
+        'No. Aliante is a master-planned community in North Las Vegas ZIP 89084. Centennial Hills is a different northwest Las Vegas area. I focus on Aliante villages, Sun City Aliante, and nearby Tule Springs — not Centennial Hills inventory. Call (702) 500-1332 if you need the ZIP confirmed for an address.',
+    },
+    {
+      question: 'How close is Aliante Casino to the homes?',
+      answer:
+        'Aliante Casino + Hotel sits at the edge of the master plan. Drive time depends on the village and the lot. I confirm commute from the address you will tour — see <a href="/contact#nearby" class="text-[var(--lux-navy)] hover:underline font-semibold">what’s nearby</a> on the contact page. Call (702) 500-1332.',
+    },
+    {
+      question: 'How is this site different from Zillow for Aliante Las Vegas?',
+      answer:
+        'Listings here refresh from the Las Vegas MLS about every 15 minutes through RealScout. Portal cards can lag. For current Aliante Las Vegas homes, use <a href="/homes-for-sale" class="text-[var(--lux-navy)] hover:underline font-semibold">live MLS search</a> or call (702) 500-1332 before you write an offer.',
+    },
   ],
   '/about': [
     {
@@ -195,6 +220,28 @@ export const pageFaqs: Record<string, GuideFaq[]> = {
       question: 'Fairway, green, or interior street — what is the difference?',
       answer:
         'Fairway lots see play and errant balls. Green-adjacent lots see more foot traffic on some holes. Interior Club Aliante streets are a different product. I map the lot before you tour. Call (702) 500-1332.',
+    },
+  ],
+  '/homes-for-sale': [
+    {
+      question: 'Where do I browse homes for sale Aliante Las Vegas?',
+      answer:
+        'This page is the live MLS view for homes for sale Aliante Las Vegas / North Las Vegas 89084. Filter villages below, or call (702) 500-1332 for an address that just hit the market.',
+    },
+    {
+      question: 'Are these the same listings I see on Zillow for Aliante Las Vegas?',
+      answer:
+        'Addresses often overlap, but timing differs. This page pulls Las Vegas MLS through RealScout and refreshes about every 15 minutes. Confirm status here or by phone before you write an offer. Call (702) 500-1332.',
+    },
+    {
+      question: 'Can I filter for new homes for sale in Aliante Las Vegas?',
+      answer:
+        'Use the MLS filters on this page for specs and resales, and use <a href="/new-construction" class="text-[var(--lux-navy)] hover:underline font-semibold">new homes for sale in Aliante Las Vegas</a> when you need buyer agency on a builder contract. Call (702) 500-1332.',
+    },
+    {
+      question: 'Do you show Aliante homes for rent here?',
+      answer:
+        'No. This is a for-sale MLS view. See <a href="/property-management" class="text-[var(--lux-navy)] hover:underline font-semibold">Aliante property management</a> for who runs the HOA — not leases.',
     },
   ],
   '/sun-city-aliante': [
