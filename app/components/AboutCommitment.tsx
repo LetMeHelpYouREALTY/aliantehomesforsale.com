@@ -6,10 +6,13 @@ import HeadingPhoto from './HeadingPhoto';
 
 export default function AboutCommitment() {
   return (
-    <section className="py-16 px-4 bg-white">
+    <section className="py-16 md:py-24 px-4 bg-white">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6" style={{ color: '#1a365d' }}>
+          <p className="text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-[var(--lux-champagne-deep)] mb-4">
+            Representation · Aliante 89084
+          </p>
+          <h2 className="lux-display text-3xl sm:text-4xl md:text-5xl text-[var(--lux-ink)] mb-6">
             Our Commitment
           </h2>
           <HeadingPhoto
@@ -18,39 +21,33 @@ export default function AboutCommitment() {
           />
         </div>
 
-        <div className="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 sm:p-12 shadow-lg">
-          <p className="text-lg sm:text-xl text-gray-800 leading-relaxed text-center mb-8">
-            We believe in <strong style={{ color: '#2c5aa0' }}>transparency</strong>,{' '}
-            <strong style={{ color: '#2c5aa0' }}>integrity</strong>, and{' '}
-            <strong style={{ color: '#2c5aa0' }}>putting our clients first</strong>. Every decision
-            we make is guided by what's best for you - whether that means negotiating harder for a
-            better price, walking away from the wrong deal, or connecting you with trusted service
-            providers.
+        <div className="border border-[var(--lux-mist)] bg-[var(--lux-stone)]/30 p-8 sm:p-12">
+          <p className="text-lg sm:text-xl text-[var(--lux-slate)] leading-relaxed text-center mb-8">
+            We believe in <strong className="text-[var(--lux-ink)]">transparency</strong>,{' '}
+            <strong className="text-[var(--lux-ink)]">integrity</strong>, and{' '}
+            <strong className="text-[var(--lux-ink)]">putting our clients first</strong>. Every
+            decision we make is guided by what&apos;s best for you — whether that means negotiating
+            harder for a better price, walking away from the wrong deal, or connecting you with
+            trusted service providers.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-            <div className="text-center p-6 bg-white rounded-xl shadow-sm">
+            <div className="text-center p-6 bg-white border border-[var(--lux-mist)]">
               <CardPhoto image={siteImages.licenseCredential} />
-              <h3 className="text-xl font-bold mb-2" style={{ color: '#1a365d' }}>
-                Transparency
-              </h3>
-              <p className="text-gray-600">Clear communication at every step</p>
+              <h3 className="lux-display text-xl text-[var(--lux-ink)] mb-2">Transparency</h3>
+              <p className="text-[var(--lux-slate)]">Clear communication at every step</p>
             </div>
 
-            <div className="text-center p-6 bg-white rounded-xl shadow-sm">
+            <div className="text-center p-6 bg-white border border-[var(--lux-mist)]">
               <CardPhoto image={siteImages.fairHousing} />
-              <h3 className="text-xl font-bold mb-2" style={{ color: '#1a365d' }}>
-                Integrity
-              </h3>
-              <p className="text-gray-600">Honest advice you can trust</p>
+              <h3 className="lux-display text-xl text-[var(--lux-ink)] mb-2">Integrity</h3>
+              <p className="text-[var(--lux-slate)]">Honest advice you can trust</p>
             </div>
 
-            <div className="text-center p-6 bg-white rounded-xl shadow-sm">
+            <div className="text-center p-6 bg-white border border-[var(--lux-mist)]">
               <CardPhoto image={siteImages.scheduleConsult} />
-              <h3 className="text-xl font-bold mb-2" style={{ color: '#1a365d' }}>
-                Client-First
-              </h3>
-              <p className="text-gray-600">Your success is our success</p>
+              <h3 className="lux-display text-xl text-[var(--lux-ink)] mb-2">Client-First</h3>
+              <p className="text-[var(--lux-slate)]">Your success is our success</p>
             </div>
           </div>
         </div>

@@ -27,10 +27,9 @@ function NeighborhoodCard({
 }: NeighborhoodCardProps) {
   return (
     <article
-      className={`bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl ${
-        featured ? 'border-4' : 'border-2'
+      className={`bg-white overflow-hidden border transition-shadow duration-300 hover:shadow-lg ${
+        featured ? 'border-[var(--lux-champagne)]' : 'border-[var(--lux-mist)]'
       }`}
-      style={featured ? { borderColor: '#2c5aa0' } : { borderColor: '#e5e7eb' }}
     >
       <div className="relative h-48">
         <MediaImage
@@ -41,57 +40,46 @@ function NeighborhoodCard({
           className="object-cover"
           loading="lazy"
         />
-        {featured && (
-          <div className="absolute top-4 right-4 bg-yellow-400 text-gray-900 px-4 py-2 rounded-full font-bold text-sm shadow-lg">
+        {featured ? (
+          <div className="absolute top-4 right-4 bg-[var(--lux-ink)] text-[var(--lux-champagne)] px-3 py-1.5 text-xs uppercase tracking-[0.16em] font-semibold">
             Featured
           </div>
-        )}
+        ) : null}
       </div>
 
       <div className="p-6">
-        <h3 className="text-2xl font-bold mb-2" style={{ color: '#1a365d' }}>
-          {name}
-        </h3>
-        <div className="inline-block bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold mb-4">
+        <h3 className="lux-display text-2xl text-[var(--lux-ink)] mb-2">{name}</h3>
+        <div className="inline-block border border-[var(--lux-champagne)]/50 text-[var(--lux-champagne-deep)] px-3 py-1 text-xs uppercase tracking-[0.14em] font-semibold mb-4">
           {tag}
         </div>
 
-        <p className="text-gray-700 mb-6 leading-relaxed">{description}</p>
+        <p className="text-[var(--lux-slate)] mb-6 leading-relaxed">{description}</p>
 
         <div className="flex flex-wrap gap-2 mb-6">
           {features.map((feature) => (
             <span
               key={feature}
-              className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-xs font-medium"
+              className="bg-[var(--lux-stone)]/50 text-[var(--lux-slate)] px-3 py-1 text-xs font-medium"
             >
               {feature}
             </span>
           ))}
         </div>
 
-        <div className="space-y-2 mb-6 pb-6 border-b-2 border-gray-100">
+        <div className="space-y-2 mb-6 pb-6 border-b border-[var(--lux-mist)]">
           {stats.map((stat) => (
             <div key={stat.label} className="flex justify-between text-sm">
-              <span className="font-bold" style={{ color: '#2c5aa0' }}>
-                {stat.label}:
-              </span>
-              <span className="text-gray-700">{stat.value}</span>
+              <span className="font-semibold text-[var(--lux-navy)]">{stat.label}:</span>
+              <span className="text-[var(--lux-slate)]">{stat.value}</span>
             </div>
           ))}
         </div>
 
         <a
           href={href}
-          className="block w-full text-center py-3 px-6 rounded-lg font-semibold text-white transition-all transform hover:scale-105 focus:ring-4 focus:ring-orange-300 focus:outline-none"
-          style={{ backgroundColor: '#ed8936' }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.backgroundColor = '#dd6b20';
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.backgroundColor = '#ed8936';
-          }}
+          className="block w-full text-center py-3 px-6 font-semibold text-[var(--lux-ink)] bg-[var(--lux-champagne)] transition-colors hover:bg-[var(--lux-champagne-deep)] hover:text-white focus:ring-2 focus:ring-[var(--lux-champagne)]/40 focus:outline-none"
         >
-          Explore {name} →
+          Explore {name}
         </a>
       </div>
     </article>
@@ -188,13 +176,16 @@ export default function NeighborhoodCards() {
   ];
 
   return (
-    <section className="py-16 px-4 bg-gray-50">
+    <section className="py-16 md:py-24 px-4 bg-[var(--lux-stone)]/30">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4" style={{ color: '#1a365d' }}>
+          <p className="text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-[var(--lux-champagne-deep)] mb-4">
+            Villages · ZIP 89084
+          </p>
+          <h2 className="lux-display text-3xl sm:text-4xl md:text-5xl text-[var(--lux-ink)] mb-4">
             Aliante villages in North Las Vegas 89084
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-lg sm:text-xl text-[var(--lux-slate)] max-w-3xl mx-auto">
             Club Aliante, gated villages, Sun City Aliante 55+, open-access streets, and nearby Tule
             Springs new construction. Confirm live MLS before you offer.
           </p>
