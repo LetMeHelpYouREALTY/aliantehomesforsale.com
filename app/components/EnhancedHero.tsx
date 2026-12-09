@@ -16,8 +16,7 @@ type EnhancedHeroProps = {
 
 export default function EnhancedHero({
   title = 'Aliante Homes for Sale',
-  subtitle =
-    'Live MLS for Club Aliante, gated villages, fairway lots, and Sun City Aliante 55+ — North Las Vegas 89084.',
+  subtitle = 'Live MLS for Club Aliante, gated villages, fairway lots, and Sun City Aliante 55+ — North Las Vegas 89084.',
   image,
 }: EnhancedHeroProps) {
   const [index, setIndex] = useState(0);
