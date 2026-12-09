@@ -5,25 +5,39 @@
 /* Critical above-the-fold styles for performance */
 body {
   margin: 0;
-  font-family: system-ui;
+  font-family: var(--font-sans), "Source Sans 3", system-ui, sans-serif;
 }
 
 .hero {
   min-height: 60vh;
 }
 
-/* ===== GLOBAL STYLES ===== */
+/* ===== LUXURY GLOBAL TOKENS ===== */
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f8fa;
+  --foreground: #121820;
+  --lux-ink: #0b1628;
+  --lux-navy: #14233a;
+  --lux-slate: #3d4a5c;
+  --lux-stone: #f7f8fa;
+  --lux-mist: #e8ecf1;
+  --lux-champagne: #b8956c;
+  --lux-champagne-deep: #9a7a52;
+  --lux-white: #ffffff;
+  --primary-color: #0b1628;
+  --secondary-color: #14233a;
+  --accent-color: #b8956c;
+  --text-color: #3d4a5c;
+  --background-color: #f7f8fa;
+  --border-color: #d5dbe3;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
 }
 
 html {
@@ -31,19 +45,124 @@ html {
 }
 
 body {
-  background: var(--background);
+  background:
+    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(184, 149, 108, 0.08), transparent 50%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(11, 22, 40, 0.06), transparent 45%),
+    var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--font-sans), "Source Sans 3", system-ui, sans-serif;
+  letter-spacing: 0.01em;
 }
 
-/* Real Estate Website Styles */
-:root {
-  --primary-color: #1a365d;
-  --secondary-color: #2c5aa0;
-  --accent-color: #ed8936;
-  --text-color: #2d3748;
-  --background-color: #ffffff;
-  --border-color: #e2e8f0;
+h1,
+h2,
+h3,
+.lux-display {
+  font-family: var(--font-display), "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+/* Ink on light surfaces only — heroes/nav use Tailwind text-white without fighting this */
+main h1:not([class*="text-white"]),
+main h2:not([class*="text-white"]),
+main h3:not([class*="text-white"]) {
+  color: var(--lux-ink);
+}
+
+/* Preserve inherited white headings inside dark overlays (e.g. FeaturedCommunities cards) */
+main .text-white h1,
+main .text-white h2,
+main .text-white h3 {
+  color: inherit;
+}
+
+/* Editorial body — explicit styles so we do not depend on @tailwindcss/typography */
+.lux-editorial {
+  max-width: none;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+.lux-editorial > * + * {
+  margin-top: 1rem;
+}
+
+.lux-editorial p {
+  color: var(--lux-slate);
+}
+
+.lux-editorial a {
+  color: var(--lux-navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.lux-editorial a:hover {
+  color: var(--lux-champagne-deep);
+}
+
+.lux-editorial-ink p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.lux-editorial-ink a {
+  color: var(--lux-champagne);
+}
+
+.lux-editorial-ink a:hover {
+  color: #d4b896;
+}
+
+@keyframes lux-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes lux-ken-burns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+.lux-ken-burns {
+  animation: lux-ken-burns 18s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lux-ken-burns {
+    animation: none;
+  }
+}
+
+.lux-fade-up {
+  animation: lux-fade-up 0.9s ease-out both;
+}
+
+.lux-fade-up-delay {
+  animation: lux-fade-up 1s ease-out 0.15s both;
+}
+
+.lux-fade-up-delay-2 {
+  animation: lux-fade-up 1s ease-out 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lux-fade-up,
+  .lux-fade-up-delay,
+  .lux-fade-up-delay-2 {
+    animation: none;
+  }
 }
 
 * {

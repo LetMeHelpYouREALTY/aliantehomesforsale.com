@@ -94,7 +94,7 @@ export default function FeaturedCommunities() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0d1b2a]/90 via-[#0d1b2a]/35 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 text-white">
-                  <h3 className="text-2xl font-bold mb-1">{community.name}</h3>
+                  <h3 className="text-2xl font-bold mb-1 text-white">{community.name}</h3>
                   <p className="text-sm text-white/90">{community.tagline}</p>
                   <span className="mt-3 inline-block text-sm font-semibold text-[#97d8c4] group-hover:underline">
                     Explore {community.name} →

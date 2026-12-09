@@ -5,18 +5,18 @@ import { homeHeroSlides, type SiteImage } from '../../lib/content/site-images';
 import AfterHeroListings from './AfterHeroListings';
 import HeroBackdrop from './HeroBackdrop';
 
-const INTERVAL_MS = 6000;
+const INTERVAL_MS = 7000;
 
 type EnhancedHeroProps = {
   title?: string;
   subtitle?: string;
-  /** Single photo matching this page H1 (golf / gated). Homepage uses the local slideshow. */
+  /** Single photo matching this page H1. Homepage uses the luxury slideshow. */
   image?: SiteImage;
 };
 
 export default function EnhancedHero({
-  title = 'Dr. Jan Duffy | Aliante North Las Vegas Real Estate',
-  subtitle = 'Homes for sale in Aliante, North Las Vegas 89084. MLS updates about every 15 minutes.',
+  title = 'Aliante Las Vegas',
+  subtitle = 'Private villages, fairway lots, and 55+ Del Webb homes in the 1,900-acre Aliante master plan — North Las Vegas 89084.',
   image,
 }: EnhancedHeroProps) {
   const [index, setIndex] = useState(0);
@@ -50,7 +50,7 @@ export default function EnhancedHero({
   return (
     <AfterHeroListings>
       <section
-        className="relative min-h-[90vh] flex items-center justify-center px-4 py-16 overflow-hidden"
+        className="relative min-h-[92vh] flex items-end md:items-center px-4 pb-20 pt-28 overflow-hidden"
         aria-labelledby="hero-heading"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
@@ -59,109 +59,96 @@ export default function EnhancedHero({
           {slides.map((slide, i) => (
             <div
               key={slide.src}
-              className="absolute inset-0 transition-opacity duration-700 ease-in-out"
+              className="absolute inset-0 transition-opacity duration-1000 ease-in-out"
               style={{ opacity: i === index ? 1 : 0 }}
               aria-hidden={i !== index}
             >
-              <HeroBackdrop image={slide} priority={i === 0} />
+              <div
+                className={i === index && !paused ? 'lux-ken-burns h-full w-full' : 'h-full w-full'}
+              >
+                <HeroBackdrop image={slide} priority={i === 0} />
+              </div>
             </div>
           ))}
         </div>
 
-        <div className="absolute inset-0 opacity-10 pointer-events-none" aria-hidden>
-          <div
-            className="absolute inset-0"
-            style={{
-              backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)',
-              backgroundSize: '40px 40px',
-            }}
-          />
-        </div>
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background:
+              'linear-gradient(115deg, rgba(11,22,40,0.88) 0%, rgba(11,22,40,0.55) 42%, rgba(11,22,40,0.2) 100%)',
+          }}
+          aria-hidden
+        />
 
-        <div className="relative z-10 max-w-7xl mx-auto w-full text-center">
+        <div className="relative z-10 max-w-6xl mx-auto w-full">
+          <p className="lux-fade-up text-xs sm:text-sm uppercase tracking-[0.28em] font-semibold text-[var(--lux-champagne)] mb-5">
+            Dr. Jan Duffy · BHHS Nevada Properties · S.0197614.LLC
+          </p>
           <h1
             id="hero-heading"
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.3)]"
+            className="lux-fade-up lux-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white max-w-4xl leading-[0.98] mb-6"
           >
             {title}
           </h1>
-          <p className="text-lg sm:text-xl md:text-2xl text-white/95 mb-8 max-w-4xl mx-auto leading-relaxed">
+          <p className="lux-fade-up-delay text-lg sm:text-xl md:text-2xl text-white/90 mb-4 max-w-2xl leading-relaxed">
             {subtitle}
           </p>
-          <p className="text-sm sm:text-base text-white/90 mb-10">
+          <p className="lux-fade-up-delay text-sm sm:text-base text-white/70 mb-10 tracking-wide">
             MLS updated about every 15 minutes · Aliante 89084 · Licensed since 2008 · 35 years in
             Las Vegas
           </p>
-          <a
-            href="#live-listings-heading"
-            className="inline-block py-4 px-8 rounded-xl font-semibold text-lg text-white bg-[#ed8936] transition-all transform hover:scale-[1.02] hover:shadow-xl focus:ring-4 focus:ring-orange-300 focus:outline-none"
-          >
-            See current listings
-          </a>
-        </div>
-
-        {showControls ? (
-          <div className="absolute bottom-8 left-0 right-0 z-10 flex items-center justify-center gap-4">
-            <button
-              type="button"
-              onClick={() => goTo(index - 1)}
-              className="p-2 rounded-full text-white/80 hover:text-white hover:bg-white/20 focus:ring-2 focus:ring-white focus:outline-none"
-              aria-label="Previous slide"
+          <div className="lux-fade-up-delay-2 flex flex-wrap gap-4">
+            <a
+              href="#live-listings-heading"
+              className="inline-flex items-center justify-center py-3.5 px-8 font-semibold text-base sm:text-lg text-[var(--lux-ink)] bg-[var(--lux-champagne)] transition-colors hover:bg-[var(--lux-champagne-deep)] hover:text-white focus:ring-2 focus:ring-white/40 focus:outline-none"
             >
-              <span className="sr-only">Previous</span>
-              <svg
-                className="w-8 h-8"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-                aria-hidden
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M15 19l-7-7 7-7"
-                />
-              </svg>
-            </button>
-            <nav className="flex gap-2" aria-label="Hero slides">
-              {slides.map((slide, i) => (
-                <button
-                  key={slide.src}
-                  type="button"
-                  aria-current={i === index ? 'true' : undefined}
-                  aria-label={`Slide ${i + 1}`}
-                  onClick={() => goTo(i)}
-                  className={`h-2.5 rounded-full transition-all focus:ring-2 focus:ring-white focus:outline-none ${
-                    i === index ? 'w-8 bg-white' : 'w-2.5 bg-white/50 hover:bg-white/70'
-                  }`}
-                />
-              ))}
-            </nav>
-            <button
-              type="button"
-              onClick={() => goTo(index + 1)}
-              className="p-2 rounded-full text-white/80 hover:text-white hover:bg-white/20 focus:ring-2 focus:ring-white focus:outline-none"
-              aria-label="Next slide"
+              See current listings
+            </a>
+            <a
+              href="tel:+17025001332"
+              className="inline-flex items-center justify-center py-3.5 px-8 font-medium text-base sm:text-lg text-white border border-white/45 transition-colors hover:bg-white/10 focus:ring-2 focus:ring-white/40 focus:outline-none"
             >
-              <span className="sr-only">Next</span>
-              <svg
-                className="w-8 h-8"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-                aria-hidden
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M9 5l7 7-7 7"
-                />
-              </svg>
-            </button>
+              Call (702) 500-1332
+            </a>
           </div>
-        ) : null}
+
+          {showControls ? (
+            <div className="mt-12 flex items-center gap-4">
+              <button
+                type="button"
+                aria-label="Previous hero image"
+                onClick={() => goTo(index - 1)}
+                className="text-white/80 hover:text-white text-sm tracking-widest uppercase"
+              >
+                Prev
+              </button>
+              <div className="flex gap-2" role="tablist" aria-label="Hero slides">
+                {slides.map((slide, i) => (
+                  <button
+                    key={slide.src}
+                    type="button"
+                    role="tab"
+                    aria-selected={i === index}
+                    aria-label={`Show slide ${i + 1}`}
+                    onClick={() => goTo(i)}
+                    className={`h-1.5 w-8 transition-colors ${
+                      i === index ? 'bg-[var(--lux-champagne)]' : 'bg-white/35 hover:bg-white/60'
+                    }`}
+                  />
+                ))}
+              </div>
+              <button
+                type="button"
+                aria-label="Next hero image"
+                onClick={() => goTo(index + 1)}
+                className="text-white/80 hover:text-white text-sm tracking-widest uppercase"
+              >
+                Next
+              </button>
+            </div>
+          ) : null}
+        </div>
       </section>
     </AfterHeroListings>
   );

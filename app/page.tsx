@@ -3,12 +3,12 @@ import { HomeSectionsBottom, HomeSectionsTop } from './components/HomeSections';
 import LatestNewsSection from './components/LatestNewsSection';
 
 export const metadata = pageMetadata({
-  title: 'Aliante Real Estate | Homes for Sale, North Las Vegas 89084',
+  title: 'Aliante Las Vegas | Luxury Homes for Sale, North Las Vegas 89084',
   description:
-    'Aliante homes for sale in North Las Vegas 89084. Fresh MLS listings, Club Aliante, Sun City 55+, gated communities. Call (702) 500-1332.',
+    'Luxury Aliante homes for sale in North Las Vegas 89084 — Club Aliante, golf-course lots, Sun City 55+. MLS about every 15 minutes. Call (702) 500-1332.',
   path: '/',
   keywords:
-    'Aliante North Las Vegas homes for sale, Aliante real estate, North Las Vegas homes, 89084 homes for sale, Aliante gated community, Sun City Aliante, Club Aliante, new construction Aliante, Aliante MLS listings',
+    'Aliante North Las Vegas homes for sale, luxury Aliante real estate, Club Aliante, Sun City Aliante, golf homes 89084, gated Aliante',
 });
 
 export default function Home() {

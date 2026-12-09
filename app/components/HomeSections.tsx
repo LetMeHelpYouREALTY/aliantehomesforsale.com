@@ -1,35 +1,27 @@
 import AgentWelcomeSection from './AgentWelcomeSection';
 import AlianteFAQ from './AlianteFAQ';
-import BuyerPathSection from './BuyerPathSection';
 import CalendlyAfterListings from './CalendlyAfterListings';
 import EnhancedHero from './EnhancedHero';
-import EnhancedMarketInsights from './EnhancedMarketInsights';
-import EnhancedPropertyTypes from './EnhancedPropertyTypes';
 import EnhancedTrustAuthority from './EnhancedTrustAuthority';
 import FeaturedCommunities from './FeaturedCommunities';
 import GbpPhotoStrip from './GbpPhotoStrip';
 import HomeCTAStrip from './HomeCTAStrip';
-import HyperlocalRealtorServices from './HyperlocalRealtorServices';
-import LifestyleHomesSection from './LifestyleHomesSection';
+import LuxuryAlianteIntro from './LuxuryAlianteIntro';
 import NearbyLocatorMap from './NearbyLocatorMap';
 import OfficeLocation from './OfficeLocation';
 import RealScoutSearchSection from './RealScoutSearchSection';
 import TestimonialsSection from './TestimonialsSection';
 
-/** Top half: Hero through Trust. Latest News is rendered between this and HomeSectionsBottom in page.tsx. */
+/** Top half: Hero → search → research editorial → communities. Latest News sits between top/bottom. */
 export function HomeSectionsTop() {
   return (
     <>
       <EnhancedHero />
       <RealScoutSearchSection />
       <CalendlyAfterListings />
-      <AgentWelcomeSection />
-      <LifestyleHomesSection />
-      <BuyerPathSection />
+      <LuxuryAlianteIntro />
       <FeaturedCommunities />
-      <HyperlocalRealtorServices />
-      <EnhancedPropertyTypes />
-      <EnhancedMarketInsights />
+      <AgentWelcomeSection />
       <EnhancedTrustAuthority />
       <TestimonialsSection />
       <GbpPhotoStrip />

@@ -16,7 +16,6 @@ type LinkItem = {
 type Band = {
   heading: string;
   image: SiteImage;
-  className: string;
   gridClass: string;
   links: LinkItem[];
 };
@@ -25,7 +24,6 @@ const BANDS: Record<ContextualLinksProps['variant'], Band> = {
   neighborhoods: {
     heading: 'Explore Aliante Neighborhoods',
     image: siteImages.neighborhoods,
-    className: 'bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl p-8 my-12',
     gridClass: 'grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4',
     links: [
       { href: '/neighborhoods/prominence', label: 'The Prominence →' },
@@ -39,7 +37,6 @@ const BANDS: Record<ContextualLinksProps['variant'], Band> = {
   builders: {
     heading: 'Builders near Aliante 89084',
     image: siteImages.volumeBuilders,
-    className: 'bg-gradient-to-r from-orange-50 to-yellow-50 rounded-xl p-8 my-12',
     gridClass: 'grid grid-cols-2 md:grid-cols-3 gap-4',
     links: [
       { href: '/builders/lennar', label: 'Lennar Homes →' },
@@ -53,7 +50,6 @@ const BANDS: Record<ContextualLinksProps['variant'], Band> = {
   buying: {
     heading: 'Home Buying Resources',
     image: siteImages.buyerTour,
-    className: 'bg-gradient-to-r from-green-50 to-teal-50 rounded-xl p-8 my-12',
     gridClass: 'grid grid-cols-2 md:grid-cols-3 gap-4',
     links: [
       { href: '/buyer-guide', label: 'Buyer Representation Guide →' },
@@ -67,7 +63,6 @@ const BANDS: Record<ContextualLinksProps['variant'], Band> = {
   selling: {
     heading: 'Home Selling Resources',
     image: siteImages.sellerPrep,
-    className: 'bg-gradient-to-r from-pink-50 to-red-50 rounded-xl p-8 my-12',
     gridClass: 'grid grid-cols-2 md:grid-cols-3 gap-4',
     links: [
       { href: '/seller-checklist', label: 'Seller Checklist →' },
@@ -79,7 +74,6 @@ const BANDS: Record<ContextualLinksProps['variant'], Band> = {
   market: {
     heading: 'Related Market Information',
     image: siteImages.marketReport,
-    className: 'bg-gradient-to-r from-indigo-50 to-blue-50 rounded-xl p-8 my-12',
     gridClass: 'grid grid-cols-2 md:grid-cols-4 gap-4',
     links: [
       { href: '/homes-for-sale', label: 'Browse Homes →' },
@@ -96,9 +90,9 @@ export default function ContextualLinks({ variant }: ContextualLinksProps) {
   const band = BANDS[variant];
 
   return (
-    <div className={band.className}>
+    <div className="border border-[var(--lux-mist)] bg-[var(--lux-stone)] p-8 my-12">
       <HeadingPhoto image={band.image} />
-      <h3 className="text-2xl font-bold mb-6" style={{ color: '#1a365d' }}>
+      <h3 className="lux-display text-2xl sm:text-3xl text-[var(--lux-ink)] mb-6">
         {band.heading}
       </h3>
       <div className={band.gridClass}>
@@ -106,7 +100,7 @@ export default function ContextualLinks({ variant }: ContextualLinksProps) {
           <Link
             key={link.href}
             href={link.href}
-            className="text-blue-600 hover:text-blue-800 font-semibold hover:underline"
+            className="text-[var(--lux-navy)] hover:text-[var(--lux-champagne-deep)] font-semibold hover:underline"
           >
             {link.label}
           </Link>

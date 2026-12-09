@@ -27,8 +27,8 @@ export default function SunCityAliante() {
       />
       <main>
         <NeighborhoodsHero
-          title="Sun City Aliante Homes for Sale | 55+ North Las Vegas 89084"
-          subtitle="Del Webb’s 55+ community inside Aliante. Ardiente is a different 55+ community in ZIP 89081. Call (702) 500-1332."
+          title="Sun City Aliante — 55+ Del Webb homes in ZIP 89084"
+          subtitle="Active-adult village inside Aliante. Ardiente is a different 55+ community in ZIP 89081. Call (702) 500-1332."
           image={pageHero('/sun-city-aliante')}
         />
         <SunCityContent />
