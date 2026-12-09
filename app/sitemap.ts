@@ -27,88 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // Builder pages - high priority
-  const builderPages: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/builders`,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/builders/lennar`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/builders/dr-horton`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/builders/tri-pointe`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/builders/del-webb`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/builders/toll-brothers`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/builders/richmond-american`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/builders/incentives`,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-  ];
-
-  // Neighborhood pages - high priority
-  const neighborhoodPages: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/neighborhoods`,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/neighborhoods/prominence`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/neighborhoods/desert-willows`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/neighborhoods/club-aliante`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/neighborhoods/paseos`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/neighborhoods/tule-springs`,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/neighborhoods/compare`,
-      changeFrequency: 'weekly',
-      priority: 0.6,
-    },
-  ];
+  // Builders + neighborhoods live in sitemap-builders.xml / sitemap-neighborhoods.xml
+  // (linked from sitemap-index.xml) so each URL is listed once.
 
   // Property type pages
   const propertyPages: MetadataRoute.Sitemap = [
@@ -159,8 +79,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/mortgage-calculator`,
+      lastModified: new Date('2026-12-08T00:00:00.000Z'),
       changeFrequency: 'monthly',
-      priority: 0.6,
+      priority: 0.7,
     },
     {
       url: `${baseUrl}/investment-analysis`,
@@ -212,13 +133,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  return [
-    ...corePages,
-    ...builderPages,
-    ...neighborhoodPages,
-    ...propertyPages,
-    ...resourcePages,
-    ...companyPages,
-    ...legalPages,
-  ];
+  return [...corePages, ...propertyPages, ...resourcePages, ...companyPages, ...legalPages];
 }
