@@ -88,23 +88,29 @@ export const siteImages = {
     'Aerial twilight view of the Aliante master plan in North Las Vegas 89084'
   ),
   prominence: img(
-    'prominence.jpg',
+    'luxury-village-prominence.jpg',
     'Luxury gated homes in The Prominence, Aliante, North Las Vegas 89084'
   ),
   desertWillows: img(
-    'desert-willows.jpg',
+    'luxury-village-desert-willows.jpg',
     'Single-family homes in Desert Willows, Aliante, North Las Vegas'
   ),
   clubAliante: img(
-    'club-aliante.jpg',
+    'luxury-h2-golf-fairway.jpg',
     'Golf-course homes at Club Aliante in North Las Vegas 89084'
   ),
-  paseos: img('paseos.jpg', 'Open-access village homes in The Paseos, Aliante, North Las Vegas'),
+  paseos: img(
+    'luxury-village-paseos.jpg',
+    'Open-access village homes in The Paseos, Aliante, North Las Vegas'
+  ),
   tuleSprings: img(
-    'tule-springs.jpg',
+    'luxury-village-tule-springs.jpg',
     'New construction homes near Tule Springs and Aliante, North Las Vegas'
   ),
-  sunCity: img('sun-city.jpg', 'Sun City Aliante 55+ Del Webb homes in North Las Vegas 89084'),
+  sunCity: img(
+    'luxury-village-sun-city.jpg',
+    'Sun City Aliante 55+ Del Webb homes in North Las Vegas 89084'
+  ),
   sunCityRec: img(
     'sun-city-rec.jpg',
     'Sun City Aliante 55+ recreation campus with pool and courts in North Las Vegas 89084'
@@ -147,18 +153,22 @@ export const siteImages = {
     'incentives.jpg',
     'New construction design-center options for an Aliante, Nevada buyer'
   ),
-  about: img('about.jpg', 'Real estate office serving Aliante, North Las Vegas'),
+  about: img('luxury-about-office.jpg', 'Real estate office serving Aliante, North Las Vegas'),
   contact: img(
-    'contact.jpg',
+    'luxury-about-office.jpg',
     'Professional office exterior near 2590 Nature Park Drive, North Las Vegas 89084'
   ),
   officeNap: img(
-    'office-nap.jpg',
+    'luxury-about-office.jpg',
     'Aliante Corporate Center at 2590 Nature Park Drive, Suite 275, North Las Vegas 89084'
   ),
   amenities: img(
-    'amenities.jpg',
+    'luxury-h2-nature-park.jpg',
     'Aliante community recreation campus with pool and desert landscaping in North Las Vegas 89084'
+  ),
+  newConstructionLuxury: img(
+    'luxury-builder-new-construction.jpg',
+    'Luxury new-construction model home near Aliante, North Las Vegas'
   ),
   fairHousing: img(
     'fair-housing.jpg',
@@ -412,7 +422,7 @@ export const pageHeroByPath: Record<string, SiteImage> = {
   '/sun-city-aliante': siteImages.sunCity,
   '/schools': siteImages.schools,
   '/builders': siteImages.builders,
-  '/new-construction': siteImages.newConstruction,
+  '/new-construction': siteImages.newConstructionLuxury,
   '/builders/lennar': siteImages.lennar,
   '/builders/dr-horton': siteImages.drHorton,
   '/builders/tri-pointe': siteImages.triPointe,
