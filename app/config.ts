@@ -53,7 +53,9 @@ export const appConfig = {
     // Content Security Policy
     csp: {
       'default-src': ["'self'"],
-      'script-src': [ 'https://widgetbe.com', 'https://*.widgetbe.com',
+      'script-src': [
+        'https://widgetbe.com',
+        'https://*.widgetbe.com',
         "'self'",
         "'unsafe-eval'",
         "'unsafe-inline'",
@@ -61,9 +63,16 @@ export const appConfig = {
         'https://www.realscout.com',
       ],
       'style-src': ["'self'", "'unsafe-inline'"],
-      'img-src': [ 'https://widgetbe.com', 'https://*.widgetbe.com',"'self'", 'data:', 'https:'],
+      'img-src': ['https://widgetbe.com', 'https://*.widgetbe.com', "'self'", 'data:', 'https:'],
       'font-src': ["'self'", 'data:'],
-      'connect-src': [ 'https://widgetbe.com', 'https://*.widgetbe.com',"'self'", 'https:', 'https://em.realscout.com', 'https://www.realscout.com'],
+      'connect-src': [
+        'https://widgetbe.com',
+        'https://*.widgetbe.com',
+        "'self'",
+        'https:',
+        'https://em.realscout.com',
+        'https://www.realscout.com',
+      ],
     },
     // Rate limiting
     rateLimit: {

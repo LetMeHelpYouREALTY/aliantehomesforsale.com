@@ -18,9 +18,9 @@ export default function TriPointeContent() {
         <p className="leading-relaxed">
           Searches for Tri Pointe Homes Las Vegas often hit this Aliante site. As of December 8,
           2026, Tri Pointe’s published new-home map still does not list an active community inside
-          the Aliante master plan (89084). Current northwest collections include Kyle Pointe
-          (Alder, Alpine Ridge, Arrow Peak) and Citrine near Skye Canyon. I still represent you if
-          you tour those models and want to compare them with{' '}
+          the Aliante master plan (89084). Current northwest collections include Kyle Pointe (Alder,
+          Alpine Ridge, Arrow Peak) and Citrine near Skye Canyon. I still represent you if you tour
+          those models and want to compare them with{' '}
           <Link href="/homes-for-sale" className="font-semibold" style={{ color: '#2c5aa0' }}>
             Aliante resale homes
           </Link>{' '}
