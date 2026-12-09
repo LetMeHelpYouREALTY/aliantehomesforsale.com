@@ -9,6 +9,7 @@ export const metadata = pageMetadata({
   description:
     'How we work to keep AlianteHomesForSale.com usable. Call (702) 500-1332 if a page, form, or widget blocks you in North Las Vegas 89084.',
   path: '/accessibility',
+  noindex: true,
 });
 
 export default function Accessibility() {

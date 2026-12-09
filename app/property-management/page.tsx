@@ -1,17 +1,19 @@
 import { pageHero } from '../../lib/content/site-images';
 import { pageMetadata } from '../../lib/seo-utils';
+import AuthorityCitations from '../components/AuthorityCitations';
+import HubLinkBand from '../components/HubLinkBand';
 import OfficeLocation from '../components/OfficeLocation';
 import PageHero from '../components/PageHero';
 import PropertyManagementContent from '../components/PropertyManagementContent';
 import PropertyManagementFAQ from '../components/PropertyManagementFAQ';
 
 export const metadata = pageMetadata({
-  title: 'Aliante Property Management | We Sell Homes — HOA Next Door',
+  title: 'Aliante Property Management | FirstService HOA vs Realtor Suite 275',
   description:
-    'Aliante property management? FirstService Residential runs the master association from Suite 100. Dr. Jan Duffy sells homes from Suite 275. Call (702) 500-1332.',
+    'Searching Aliante property management? FirstService Residential runs the master HOA from Suite 100. Dr. Jan Duffy lists and sells homes from Suite 275. Call (702) 500-1332.',
   path: '/property-management',
   keywords:
-    'aliante property management, realty management aliante, firstservice residential aliante, aliante leasing agent, aliante rental management',
+    'aliante property management, firstservice residential aliante, aliante hoa, aliante realtor suite 275',
 });
 
 export default function PropertyManagementPage() {
@@ -25,6 +27,11 @@ export default function PropertyManagementPage() {
       />
       <PropertyManagementContent />
       <PropertyManagementFAQ />
+      <AuthorityCitations
+        variant="property-management"
+        heading="Who manages Aliante vs who sells homes"
+      />
+      <HubLinkBand heading="Looking to buy or sell in Aliante instead?" />
       <OfficeLocation />
     </main>
   );

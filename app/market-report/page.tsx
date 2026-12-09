@@ -9,9 +9,9 @@ import PageFAQ from '../components/PageFAQ';
 import PropertyCategories from '../components/PropertyCategories';
 
 export const metadata = pageMetadata({
-  title: 'Aliante Market Report | 89084 MLS Trends, North Las Vegas',
+  title: 'Aliante Real Estate Market Report | North Las Vegas 89084 MLS',
   description:
-    'Aliante, North Las Vegas 89084 market tools from live MLS. Confirm current medians on the widgets. Call (702) 500-1332.',
+    'Aliante real estate market report for North Las Vegas 89084 — live MLS trends for villages and new construction. Confirm current numbers on the widgets. Call (702) 500-1332.',
   path: '/market-report',
 });
 

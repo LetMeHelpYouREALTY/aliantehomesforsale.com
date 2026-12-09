@@ -1,19 +1,21 @@
 import { pageHero } from '../../lib/content/site-images';
 import { pageMetadata } from '../../lib/seo-utils';
+import AuthorityCitations from '../components/AuthorityCitations';
 import ContactFAQ from '../components/ContactFAQ';
 import ContactHero from '../components/ContactHero';
 import ContactMethods from '../components/ContactMethods';
 import ContactWhyChoose from '../components/ContactWhyChoose';
 import EnhancedContactForm from '../components/EnhancedContactForm';
+import HubLinkBand from '../components/HubLinkBand';
 import NearbyLocatorMap from '../components/NearbyLocatorMap';
 import OfficeLocation from '../components/OfficeLocation';
 
 export const metadata = pageMetadata({
-  title: 'Contact Aliante Realtor | (702) 500-1332 · North Las Vegas',
+  title: 'Contact Aliante Real Estate Agent | Call (702) 500-1332',
   description:
-    'Call Dr. Jan Duffy at (702) 500-1332. Buyer or seller representation in Aliante, North Las Vegas 89084. Office at 2590 Nature Park Drive, Suite 275.',
+    'Talk with Dr. Jan Duffy about Aliante real estate in North Las Vegas 89084. Call (702) 500-1332 or visit 2590 Nature Park Drive, Suite 275.',
   path: '/contact',
-  keywords: 'contact aliante realtor, dr jan duffy phone, aliante real estate 89084',
+  keywords: 'aliante real estate, contact aliante realtor, dr jan duffy phone, 89084',
 });
 
 export default function Contact() {
@@ -36,6 +38,9 @@ export default function Contact() {
 
       {/* FAQ with schema (AEO) */}
       <ContactFAQ />
+
+      <AuthorityCitations variant="contact" heading="Maps, scheduling, and brokerage" />
+      <HubLinkBand heading="Browse Aliante before you call" />
 
       {/* Office Location & Map */}
       <OfficeLocation />

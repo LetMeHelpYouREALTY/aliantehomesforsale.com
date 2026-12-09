@@ -6,6 +6,7 @@ import EnhancedTrustAuthority from './EnhancedTrustAuthority';
 import FeaturedCommunities from './FeaturedCommunities';
 import GbpPhotoStrip from './GbpPhotoStrip';
 import HomeCTAStrip from './HomeCTAStrip';
+import HubLinkBand from './HubLinkBand';
 import LuxuryAlianteIntro from './LuxuryAlianteIntro';
 import NearbyLocatorMap from './NearbyLocatorMap';
 import OfficeLocation from './OfficeLocation';
@@ -20,6 +21,7 @@ export function HomeSectionsTop() {
       <RealScoutSearchSection />
       <CalendlyAfterListings />
       <LuxuryAlianteIntro />
+      <HubLinkBand />
       <FeaturedCommunities />
       <AgentWelcomeSection />
       <EnhancedTrustAuthority />

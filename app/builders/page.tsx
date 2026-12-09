@@ -11,19 +11,20 @@ import PageFAQ from '../components/PageFAQ';
 import TopBuilders from '../components/TopBuilders';
 
 export const metadata = pageMetadata({
-  title: 'Aliante Builders | Lennar, D.R. Horton, Del Webb — 89084',
+  title: 'Home Builders Near Aliante Las Vegas | Lennar, Horton, Del Webb',
   description:
-    'Compare Lennar, D.R. Horton, and Del Webb near Aliante, North Las Vegas 89084. Independent buyer’s agent. Confirm live incentives. Call (702) 500-1332.',
+    'Compare home builders near Aliante and North Las Vegas 89084 — Lennar, D.R. Horton, Del Webb. Independent buyer’s agent. Confirm live incentives. Call (702) 500-1332.',
   path: '/builders',
-  keywords: 'aliante builders, lennar aliante, dr horton tule springs, del webb sun city aliante',
+  keywords:
+    'home builders las vegas, las vegas new home builders, aliante builders, lennar, dr horton, del webb',
 });
 
 export default function Builders() {
   return (
     <main className="builders-page">
       <NewConstructionHero
-        title="Aliante Builders | Lennar, D.R. Horton, Del Webb — 89084"
-        subtitle="Independent buyer representation in Aliante and nearby Tule Springs. Call (702) 500-1332."
+        title="Home builders near Aliante Las Vegas — Lennar, Horton, Del Webb"
+        subtitle="Independent buyer representation in Aliante 89084 and nearby Tule Springs. Call (702) 500-1332."
         filterHeading="Compare Aliante and Tule Springs builders"
         image={pageHero('/builders')}
       />

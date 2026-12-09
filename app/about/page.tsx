@@ -7,6 +7,8 @@ import AboutFAQ from '../components/AboutFAQ';
 import AboutHero from '../components/AboutHero';
 import AboutStats from '../components/AboutStats';
 import AboutWhyChooseUs from '../components/AboutWhyChooseUs';
+import AuthorityCitations from '../components/AuthorityCitations';
+import HubLinkBand from '../components/HubLinkBand';
 
 export const metadata = pageMetadata({
   title: 'Aliante Realtor | Dr. Jan Duffy, North Las Vegas 89084',
@@ -35,6 +37,9 @@ export default function About() {
 
       {/* FAQ with schema (AEO) */}
       <AboutFAQ />
+
+      <AuthorityCitations variant="about" heading="License, brokerage, and profiles" />
+      <HubLinkBand heading="Aliante pages clients ask for next" />
 
       {/* CTA Section */}
       <AboutCTA />
