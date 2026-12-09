@@ -15,8 +15,8 @@ type EnhancedHeroProps = {
 };
 
 export default function EnhancedHero({
-  title = 'Aliante Las Vegas',
-  subtitle = 'Private villages, fairway lots, and 55+ Del Webb homes in the 1,900-acre Aliante master plan — North Las Vegas 89084.',
+  title = 'Aliante Homes for Sale',
+  subtitle = 'Live MLS for Club Aliante, gated villages, fairway lots, and Sun City Aliante 55+ — North Las Vegas 89084.',
   image,
 }: EnhancedHeroProps) {
   const [index, setIndex] = useState(0);

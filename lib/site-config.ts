@@ -5,10 +5,10 @@
  */
 export const siteConfig = {
   siteUrl: 'https://www.aliantehomesforsale.com',
-  siteName: 'Aliante Las Vegas | Homes by Dr. Jan Duffy',
-  defaultTitle: 'Aliante Las Vegas | Luxury Homes for Sale, North Las Vegas 89084',
+  siteName: 'Aliante Homes for Sale | Dr. Jan Duffy',
+  defaultTitle: 'Aliante Homes for Sale | North Las Vegas 89084 Luxury MLS',
   defaultDescription:
-    'Luxury Aliante homes for sale in North Las Vegas 89084 — Club Aliante, golf-course lots, Sun City 55+. MLS about every 15 minutes. Call (702) 500-1332.',
+    'Aliante homes for sale in North Las Vegas 89084 — live MLS for Club Aliante, gated villages, golf lots, and Sun City 55+. Call (702) 500-1332.',
   agentName: 'Dr. Jan Duffy',
   /** Official circular portrait used for favicon, nav, footer, and agent sections. */
   agentImage: '/images/dr-jan-duffy.png',

@@ -9,12 +9,12 @@ import NeighborhoodsHero from '../components/NeighborhoodsHero';
 import PageFAQ from '../components/PageFAQ';
 
 export const metadata = pageMetadata({
-  title: 'Aliante Neighborhoods 89084 | Club Aliante, Sun City, Gated',
+  title: 'Aliante Neighborhoods Guide | Club Aliante, Prominence, Sun City',
   description:
-    'Aliante neighborhoods, North Las Vegas 89084: Club Aliante, Sun City, The Prominence, Desert Willows, The Paseos, and nearby Tule Springs. Call (702) 500-1332.',
+    'Compare Aliante neighborhoods in North Las Vegas 89084 — Club Aliante, The Prominence, Desert Willows, The Paseos, Sun City 55+, and Tule Springs. Call (702) 500-1332.',
   path: '/neighborhoods',
   keywords:
-    'aliante neighborhoods, club aliante, sun city aliante, gated communities north las vegas 89084',
+    'aliante neighborhoods, aliante north las vegas real estate, club aliante, sun city aliante, gated communities 89084',
 });
 
 export default function Neighborhoods() {
@@ -24,8 +24,8 @@ export default function Neighborhoods() {
       <main className="neighborhoods-page">
         {/* Hero Section */}
         <NeighborhoodsHero
-          title="Aliante neighborhoods — gated, golf, and 55+ villages"
-          subtitle="Club Aliante, Sun City Aliante, The Prominence, Desert Willows, The Paseos, and nearby Tule Springs. Call (702) 500-1332."
+          title="Aliante neighborhoods guide — gated, golf, and 55+"
+          subtitle="Compare Club Aliante, The Prominence, Desert Willows, The Paseos, Sun City Aliante, and nearby Tule Springs. Call (702) 500-1332."
           image={pageHero('/neighborhoods')}
         />
 

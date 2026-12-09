@@ -9,6 +9,7 @@ export const metadata = pageMetadata({
   description:
     'Terms of service for AlianteHomesForSale.com. Rules for using this Aliante, North Las Vegas 89084 real estate website. Call (702) 500-1332.',
   path: '/terms-of-service',
+  noindex: true,
 });
 
 export default function TermsOfService() {

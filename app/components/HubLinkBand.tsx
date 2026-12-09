@@ -1,0 +1,79 @@
+import Link from 'next/link';
+
+type HubLink = {
+  href: string;
+  anchor: string;
+  blurb: string;
+};
+
+const DEFAULT_LINKS: HubLink[] = [
+  {
+    href: '/homes-for-sale',
+    anchor: 'Aliante homes for sale',
+    blurb: 'Live MLS listings in North Las Vegas 89084',
+  },
+  {
+    href: '/neighborhoods',
+    anchor: 'Aliante neighborhoods guide',
+    blurb: 'Club Aliante, Prominence, Desert Willows, Sun City',
+  },
+  {
+    href: '/builders',
+    anchor: 'Home builders near Aliante',
+    blurb: 'Lennar, D.R. Horton, and Del Webb compared',
+  },
+  {
+    href: '/gated-communities',
+    anchor: 'Gated communities in Aliante',
+    blurb: 'Controlled-access villages with live inventory',
+  },
+  {
+    href: '/sun-city-aliante',
+    anchor: 'Sun City Aliante homes for sale',
+    blurb: 'Del Webb 55+ inside ZIP 89084',
+  },
+  {
+    href: '/market-report',
+    anchor: 'Aliante real estate market report',
+    blurb: 'MLS trends for villages and new construction',
+  },
+];
+
+type HubLinkBandProps = {
+  heading?: string;
+  links?: HubLink[];
+};
+
+/** Descriptive internal hub links — builds equity beyond nav/footer chrome. */
+export default function HubLinkBand({
+  heading = 'Start with these Aliante 89084 guides',
+  links = DEFAULT_LINKS,
+}: HubLinkBandProps) {
+  return (
+    <section className="py-14 md:py-20 px-4 bg-[var(--lux-stone)] border-y border-[var(--lux-mist)]">
+      <div className="max-w-6xl mx-auto">
+        <p className="text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-[var(--lux-champagne-deep)] mb-3">
+          Internal guides · Aliante
+        </p>
+        <h2 className="lux-display text-3xl sm:text-4xl text-[var(--lux-ink)] mb-8">{heading}</h2>
+        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {links.map((link) => (
+            <li key={link.href}>
+              <Link
+                href={link.href}
+                className="block group border border-[var(--lux-mist)] bg-white p-5 hover:border-[var(--lux-champagne)] transition-colors"
+              >
+                <span className="font-semibold text-[var(--lux-navy)] group-hover:text-[var(--lux-champagne-deep)] group-hover:underline">
+                  {link.anchor}
+                </span>
+                <span className="mt-2 block text-sm text-[var(--lux-slate)] leading-relaxed">
+                  {link.blurb}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}

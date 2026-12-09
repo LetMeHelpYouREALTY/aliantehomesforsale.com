@@ -14,6 +14,8 @@ export const metadata = pageMetadata({
   description:
     'Search Aliante homes for sale with MLS filters. ZIP 89084. Updated about every 15 minutes. Call (702) 500-1332.',
   path: '/search',
+  // Tool UI — keep crawlable links, stop competing with /homes-for-sale in SERPs.
+  noindex: true,
 });
 
 export default function Search() {

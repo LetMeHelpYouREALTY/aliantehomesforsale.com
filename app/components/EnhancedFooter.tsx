@@ -15,15 +15,14 @@ const navigateLinks = [
 ];
 
 const companyLinks = [
-  { href: '/builders', label: 'Builders Guide' },
+  { href: '/builders', label: 'Home builders near Aliante' },
   { href: '/builders/tri-pointe', label: 'Tri Pointe near Aliante' },
-  { href: '/buyer-guide', label: 'Buyer Representation, 89084' },
-  { href: '/property-management', label: 'Aliante Property Management (Not Us)' },
-  { href: '/gated-communities', label: 'Gated Communities' },
-  { href: '/sun-city-aliante', label: 'Sun City Aliante' },
-  { href: '/seller-checklist', label: 'Seller Checklist' },
-  { href: '/schools', label: 'Schools' },
-  { href: '/fair-housing', label: 'Fair Housing' },
+  { href: '/buyer-guide', label: 'Buyer representation, 89084' },
+  { href: '/property-management', label: 'Aliante property management (not us)' },
+  { href: '/gated-communities', label: 'Gated communities in Aliante' },
+  { href: '/sun-city-aliante', label: 'Sun City Aliante homes for sale' },
+  { href: '/seller-checklist', label: 'Seller checklist' },
+  { href: '/schools', label: 'Schools near Aliante' },
 ];
 
 export default function EnhancedFooter() {

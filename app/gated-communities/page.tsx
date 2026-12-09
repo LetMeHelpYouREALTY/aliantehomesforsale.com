@@ -8,12 +8,12 @@ import PageFAQ from '../components/PageFAQ';
 import PageHero from '../components/PageHero';
 
 export const metadata = pageMetadata({
-  title: 'Gated Communities in Aliante | North Las Vegas 89084',
+  title: 'Gated Communities in Aliante Las Vegas | Club Aliante & Prominence',
   description:
-    'Luxury gated villages in Aliante 89084: Club Aliante, The Prominence, Courts at Aliante, Terrasini. Controlled access + live MLS. Call (702) 500-1332.',
+    'Gated communities inside Aliante, North Las Vegas 89084 — Club Aliante, The Prominence, Courts at Aliante. Controlled access + live MLS. Call (702) 500-1332.',
   path: '/gated-communities',
   keywords:
-    'gated community las vegas, gated communities in las vegas, aliante gated, Club Aliante',
+    'gated community, gated communities aliante, club aliante, the prominence, courts at aliante, north las vegas 89084',
 });
 
 export default function GatedCommunities() {

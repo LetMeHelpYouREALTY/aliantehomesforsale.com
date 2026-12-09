@@ -18,12 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily',
       priority: 0.9,
     },
-    {
-      url: `${baseUrl}/search`,
-      lastModified: new Date('2026-12-08T00:00:00.000Z'),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
+    // /search is noindex (tool UI) — omit from sitemap so equity stays on /homes-for-sale.
     {
       url: `${baseUrl}/new-construction`,
       lastModified: new Date('2026-12-09T00:00:00.000Z'),
@@ -60,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const resourcePages: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/market-report`,
-      lastModified: new Date('2026-11-15T00:00:00.000Z'),
+      lastModified: new Date('2026-12-09T00:00:00.000Z'),
       changeFrequency: 'daily',
       priority: 0.8,
     },
@@ -84,7 +79,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/property-management`,
-      lastModified: new Date('2026-08-31T00:00:00.000Z'),
+      lastModified: new Date('2026-12-09T00:00:00.000Z'),
       changeFrequency: 'monthly',
       priority: 0.7,
     },
@@ -123,32 +118,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const legalPages: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/privacy-policy`,
-      lastModified: new Date('2026-01-15T00:00:00.000Z'),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/terms-of-service`,
-      lastModified: new Date('2026-01-15T00:00:00.000Z'),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/accessibility`,
-      lastModified: new Date('2026-01-15T00:00:00.000Z'),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/fair-housing`,
-      lastModified: new Date('2026-01-15T00:00:00.000Z'),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-  ];
-
-  return [...corePages, ...propertyPages, ...resourcePages, ...companyPages, ...legalPages];
+  // Legal/utility pages are noindex (or compliance-only) — keep reachable via footer, omit from sitemap.
+  return [...corePages, ...propertyPages, ...resourcePages, ...companyPages];
 }

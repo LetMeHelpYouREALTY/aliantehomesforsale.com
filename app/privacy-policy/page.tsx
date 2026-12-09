@@ -9,6 +9,7 @@ export const metadata = pageMetadata({
   description:
     'Privacy policy for AlianteHomesForSale.com. How Dr. Jan Duffy collects, uses, and protects Aliante real estate inquiry data in ZIP 89084.',
   path: '/privacy-policy',
+  noindex: true,
 });
 
 export default function PrivacyPolicy() {
