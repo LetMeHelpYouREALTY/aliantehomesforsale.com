@@ -7,7 +7,6 @@ import NeighborhoodComparison from '../components/NeighborhoodComparison';
 import NeighborhoodsCTA from '../components/NeighborhoodsCTA';
 import NeighborhoodsHero from '../components/NeighborhoodsHero';
 import PageFAQ from '../components/PageFAQ';
-import StructuredData from '../components/StructuredData';
 
 export const metadata = pageMetadata({
   title: 'Aliante Neighborhoods 89084 | Club Aliante, Sun City, Gated',
@@ -21,8 +20,7 @@ export const metadata = pageMetadata({
 export default function Neighborhoods() {
   return (
     <>
-      <StructuredData type="NeighborhoodGuide" />
-
+      {/* Neighborhood ItemList lives in sitewide EntityGraphSchema — no duplicate StructuredData. */}
       <main className="neighborhoods-page">
         {/* Hero Section */}
         <NeighborhoodsHero
