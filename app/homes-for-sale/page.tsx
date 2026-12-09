@@ -20,25 +20,23 @@ export const metadata = pageMetadata({
 
 export default function HomesForSale() {
   return (
-    <>
-      <main className="homes-for-sale-page">
-        <HomesForSaleHero />
+    <main className="homes-for-sale-page">
+      <HomesForSaleHero />
 
-        <RealScoutSearchSection />
-        <CalendlyAfterListings />
+      <RealScoutSearchSection />
+      <CalendlyAfterListings />
 
-        <PropertyCategories />
+      <PropertyCategories />
 
-        <HomesMarketSnapshot />
+      <HomesMarketSnapshot />
 
-        <HomesSearchTips />
+      <HomesSearchTips />
 
-        <HubLinkBand heading="Related Aliante searches people ask next" />
+      <HubLinkBand heading="Related Aliante searches people ask next" />
 
-        <PageFAQ path="/homes-for-sale" title="Aliante Las Vegas homes for sale — FAQ" />
+      <PageFAQ path="/homes-for-sale" title="Aliante Las Vegas homes for sale — FAQ" />
 
-        <HomesCTA />
-      </main>
-    </>
+      <HomesCTA />
+    </main>
   );
 }
