@@ -90,7 +90,7 @@ export default function ContextualLinks({ variant }: ContextualLinksProps) {
   const band = BANDS[variant];
 
   return (
-    <div className="border border-[var(--lux-mist)] bg-[var(--lux-stone)]/25 p-8 my-12">
+    <div className="border border-[var(--lux-mist)] bg-[var(--lux-stone)] p-8 my-12">
       <HeadingPhoto image={band.image} />
       <h3 className="lux-display text-2xl sm:text-3xl text-[var(--lux-ink)] mb-6">
         {band.heading}

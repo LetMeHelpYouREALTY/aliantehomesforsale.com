@@ -21,7 +21,7 @@ export default function AboutCommitment() {
           />
         </div>
 
-        <div className="border border-[var(--lux-mist)] bg-[var(--lux-stone)]/30 p-8 sm:p-12">
+        <div className="border border-[var(--lux-mist)] bg-[var(--lux-stone)] p-8 sm:p-12">
           <p className="text-lg sm:text-xl text-[var(--lux-slate)] leading-relaxed text-center mb-8">
             We believe in <strong className="text-[var(--lux-ink)]">transparency</strong>,{' '}
             <strong className="text-[var(--lux-ink)]">integrity</strong>, and{' '}

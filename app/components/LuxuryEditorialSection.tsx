@@ -15,8 +15,9 @@ type LuxuryEditorialSectionProps = {
 };
 
 /**
- * Shared H2/H3 editorial block: luxury type, optional heading-matched photo, prose.
+ * Shared H2/H3 editorial block: luxury type, optional heading-matched photo, body copy.
  * One job per section — heading + short lead + body.
+ * Link/paragraph styles live in `.lux-editorial` (globals.css) — no typography plugin.
  */
 export default function LuxuryEditorialSection({
   id,
@@ -40,6 +41,8 @@ export default function LuxuryEditorialSection({
   const leadColor = tone === 'ink' ? 'text-white/85' : 'text-[var(--lux-slate)]';
   const eyebrowColor =
     tone === 'ink' ? 'text-[var(--lux-champagne)]' : 'text-[var(--lux-champagne-deep)]';
+  const bodyClass = tone === 'ink' ? 'lux-editorial lux-editorial-ink' : 'lux-editorial';
+  const photoTone = tone === 'ink' ? 'ink' : 'light';
 
   return (
     <section id={id} className={`py-16 md:py-24 px-4 ${surface}`}>
@@ -60,17 +63,13 @@ export default function LuxuryEditorialSection({
           <p className={`text-lg sm:text-xl leading-relaxed max-w-3xl mb-8 ${leadColor}`}>{lead}</p>
         ) : null}
         {image ? (
-          <HeadingPhoto image={image} {...(imageCaption ? { caption: imageCaption } : {})} />
+          <HeadingPhoto
+            image={image}
+            tone={photoTone}
+            {...(imageCaption ? { caption: imageCaption } : {})}
+          />
         ) : null}
-        <div
-          className={`prose prose-lg max-w-none ${
-            tone === 'ink'
-              ? 'prose-invert prose-p:text-white/90 prose-a:text-[var(--lux-champagne)]'
-              : 'prose-p:text-[var(--lux-slate)] prose-a:text-[var(--lux-navy)]'
-          }`}
-        >
-          {children}
-        </div>
+        <div className={bodyClass}>{children}</div>
       </div>
     </section>
   );

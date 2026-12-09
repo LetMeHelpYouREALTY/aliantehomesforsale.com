@@ -44,9 +44,10 @@ export default function EnhancedNavigation() {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b ${
           isScrolled
-            ? 'bg-[var(--lux-ink)]/95 backdrop-blur-md border-white/10 py-2'
+            ? 'backdrop-blur-md border-white/10 py-2'
             : 'bg-[var(--lux-ink)] border-transparent py-4'
         }`}
+        style={isScrolled ? { backgroundColor: 'rgba(11, 22, 40, 0.95)' } : undefined}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center">

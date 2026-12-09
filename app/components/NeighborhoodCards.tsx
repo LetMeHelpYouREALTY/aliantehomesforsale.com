@@ -49,7 +49,7 @@ function NeighborhoodCard({
 
       <div className="p-6">
         <h3 className="lux-display text-2xl text-[var(--lux-ink)] mb-2">{name}</h3>
-        <div className="inline-block border border-[var(--lux-champagne)]/50 text-[var(--lux-champagne-deep)] px-3 py-1 text-xs uppercase tracking-[0.14em] font-semibold mb-4">
+        <div className="inline-block border border-[var(--lux-champagne)] text-[var(--lux-champagne-deep)] px-3 py-1 text-xs uppercase tracking-[0.14em] font-semibold mb-4">
           {tag}
         </div>
 
@@ -59,7 +59,7 @@ function NeighborhoodCard({
           {features.map((feature) => (
             <span
               key={feature}
-              className="bg-[var(--lux-stone)]/50 text-[var(--lux-slate)] px-3 py-1 text-xs font-medium"
+              className="bg-[var(--lux-mist)] text-[var(--lux-slate)] px-3 py-1 text-xs font-medium"
             >
               {feature}
             </span>
@@ -77,7 +77,7 @@ function NeighborhoodCard({
 
         <a
           href={href}
-          className="block w-full text-center py-3 px-6 font-semibold text-[var(--lux-ink)] bg-[var(--lux-champagne)] transition-colors hover:bg-[var(--lux-champagne-deep)] hover:text-white focus:ring-2 focus:ring-[var(--lux-champagne)]/40 focus:outline-none"
+          className="block w-full text-center py-3 px-6 font-semibold text-[var(--lux-ink)] bg-[var(--lux-champagne)] transition-colors hover:bg-[var(--lux-champagne-deep)] hover:text-white focus:ring-2 focus:ring-[var(--lux-champagne)] focus:outline-none"
         >
           Explore {name}
         </a>
@@ -176,7 +176,7 @@ export default function NeighborhoodCards() {
   ];
 
   return (
-    <section className="py-16 md:py-24 px-4 bg-[var(--lux-stone)]/30">
+    <section className="py-16 md:py-24 px-4 bg-[var(--lux-stone)]">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <p className="text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-[var(--lux-champagne-deep)] mb-4">

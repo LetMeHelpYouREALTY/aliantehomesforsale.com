@@ -50,7 +50,7 @@ export default function NewConstructionHero({
               <a
                 key={builder.href}
                 href={builder.href}
-                className="px-5 py-2.5 text-sm font-semibold tracking-wide border border-[var(--lux-ink)]/20 text-[var(--lux-ink)] hover:bg-[var(--lux-ink)] hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--lux-champagne)]"
+                className="px-5 py-2.5 text-sm font-semibold tracking-wide border border-[var(--lux-mist)] text-[var(--lux-ink)] hover:bg-[var(--lux-ink)] hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--lux-champagne)]"
               >
                 {builder.name}
               </a>

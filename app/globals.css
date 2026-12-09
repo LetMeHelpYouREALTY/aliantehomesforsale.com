@@ -70,6 +70,51 @@ main h3:not([class*="text-white"]) {
   color: var(--lux-ink);
 }
 
+/* Preserve inherited white headings inside dark overlays (e.g. FeaturedCommunities cards) */
+main .text-white h1,
+main .text-white h2,
+main .text-white h3 {
+  color: inherit;
+}
+
+/* Editorial body — explicit styles so we do not depend on @tailwindcss/typography */
+.lux-editorial {
+  max-width: none;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+.lux-editorial > * + * {
+  margin-top: 1rem;
+}
+
+.lux-editorial p {
+  color: var(--lux-slate);
+}
+
+.lux-editorial a {
+  color: var(--lux-navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.lux-editorial a:hover {
+  color: var(--lux-champagne-deep);
+}
+
+.lux-editorial-ink p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.lux-editorial-ink a {
+  color: var(--lux-champagne);
+}
+
+.lux-editorial-ink a:hover {
+  color: #d4b896;
+}
+
 @keyframes lux-fade-up {
   from {
     opacity: 0;

@@ -7,10 +7,19 @@ type HeadingPhotoProps = {
   image: SiteImage;
   caption?: string;
   priority?: boolean;
+  /** Match parent editorial surface so captions stay readable on ink sections. */
+  tone?: 'light' | 'ink';
 };
 
 /** H2/H3 section photo — full-bleed edge treatment, no floating card chrome. */
-export default function HeadingPhoto({ image, caption, priority = false }: HeadingPhotoProps) {
+export default function HeadingPhoto({
+  image,
+  caption,
+  priority = false,
+  tone = 'light',
+}: HeadingPhotoProps) {
+  const captionColor = tone === 'ink' ? 'text-white/75' : 'text-[var(--lux-slate)]';
+
   return (
     <figure className="mb-10 -mx-4 sm:mx-0 overflow-hidden">
       <div className="relative aspect-[16/9] sm:aspect-[21/9] overflow-hidden">
@@ -33,7 +42,7 @@ export default function HeadingPhoto({ image, caption, priority = false }: Headi
         />
       </div>
       {caption ? (
-        <figcaption className="px-4 sm:px-0 pt-3 text-sm tracking-wide text-[var(--lux-slate)]">
+        <figcaption className={`px-4 sm:px-0 pt-3 text-sm tracking-wide ${captionColor}`}>
           {caption}
         </figcaption>
       ) : null}

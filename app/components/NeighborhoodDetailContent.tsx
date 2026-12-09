@@ -41,7 +41,7 @@ export default function NeighborhoodDetailContent({ village }: NeighborhoodDetai
           />
         ) : null}
 
-        <div className="prose prose-lg max-w-none prose-p:text-[var(--lux-slate)] prose-a:text-[var(--lux-navy)] space-y-4">
+        <div className="lux-editorial space-y-4">
           {guide.intro.map((paragraph) => (
             <p key={paragraph.slice(0, 48)} className="leading-relaxed">
               {paragraph}

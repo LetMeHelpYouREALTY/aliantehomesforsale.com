@@ -40,7 +40,7 @@ function BuilderCard({
       <div className="bg-[var(--lux-ink)] p-6 text-white">
         <div className="flex justify-between items-start mb-4 gap-3">
           <div className="lux-display text-2xl sm:text-3xl tracking-wide">{name}</div>
-          <div className="shrink-0 border border-[var(--lux-champagne)]/50 px-3 py-1.5 text-xs uppercase tracking-[0.18em] text-[var(--lux-champagne)]">
+          <div className="shrink-0 border border-[var(--lux-champagne)] px-3 py-1.5 text-xs uppercase tracking-[0.18em] text-[var(--lux-champagne)]">
             {badge}
           </div>
         </div>
@@ -77,7 +77,7 @@ function BuilderCard({
           </ul>
         </div>
 
-        <div className="mb-6 bg-[var(--lux-stone)]/40 border border-[var(--lux-mist)] p-4">
+        <div className="mb-6 bg-[var(--lux-mist)] border border-[var(--lux-mist)] p-4">
           <h4 className="text-sm uppercase tracking-[0.16em] font-semibold text-[var(--lux-ink)] mb-3">
             Incentives
           </h4>
@@ -97,13 +97,13 @@ function BuilderCard({
         <div className="flex flex-col sm:flex-row gap-3">
           <a
             href={primaryCTA.href}
-            className="flex-1 text-center py-3 px-6 font-semibold text-[var(--lux-ink)] bg-[var(--lux-champagne)] transition-colors hover:bg-[var(--lux-champagne-deep)] hover:text-white focus:ring-2 focus:ring-[var(--lux-champagne)]/40 focus:outline-none"
+            className="flex-1 text-center py-3 px-6 font-semibold text-[var(--lux-ink)] bg-[var(--lux-champagne)] transition-colors hover:bg-[var(--lux-champagne-deep)] hover:text-white focus:ring-2 focus:ring-[var(--lux-champagne)] focus:outline-none"
           >
             {primaryCTA.text}
           </a>
           <a
             href={secondaryCTA.href}
-            className="flex-1 text-center py-3 px-6 font-semibold text-[var(--lux-navy)] border border-[var(--lux-navy)] transition-colors hover:bg-[var(--lux-navy)] hover:text-white focus:ring-2 focus:ring-[var(--lux-navy)]/30 focus:outline-none"
+            className="flex-1 text-center py-3 px-6 font-semibold text-[var(--lux-navy)] border border-[var(--lux-navy)] transition-colors hover:bg-[var(--lux-navy)] hover:text-white focus:ring-2 focus:ring-[var(--lux-navy)] focus:outline-none"
           >
             {secondaryCTA.text}
           </a>
@@ -240,7 +240,7 @@ export default function TopBuilders() {
   ];
 
   return (
-    <section className="py-16 md:py-24 px-4 bg-[var(--lux-stone)]/30">
+    <section className="py-16 md:py-24 px-4 bg-[var(--lux-stone)]">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <p className="text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-[var(--lux-champagne-deep)] mb-4">
