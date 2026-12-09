@@ -47,9 +47,10 @@ const BANDS: Record<ContextualLinksProps['variant'], Band> = {
       { href: '/builders/del-webb', label: 'Del Webb Sun City Aliante →' },
       { href: '/builders/toll-brothers', label: 'Toll Brothers near Aliante →' },
       { href: '/builders/incentives', label: 'Builder incentives near Aliante →' },
-      { href: '/new-construction', label: 'New-construction buyer agency →' },
-      { href: '/homes-for-sale', label: 'Aliante homes for sale →' },
+      { href: '/new-construction', label: 'New homes for sale in Aliante Las Vegas →' },
+      { href: '/homes-for-sale', label: 'Aliante Las Vegas homes for sale →' },
       { href: '/neighborhoods', label: 'Aliante neighborhoods guide →' },
+      { href: '/sun-city-aliante', label: 'Sun City Aliante →' },
     ],
   },
   buying: {

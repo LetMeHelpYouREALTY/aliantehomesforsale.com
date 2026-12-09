@@ -1,46 +1,42 @@
 import { pageMetadata } from '../../lib/seo-utils';
-import AlianteFAQ from '../components/AlianteFAQ';
 import CalendlyAfterListings from '../components/CalendlyAfterListings';
 import HomesCTA from '../components/HomesCTA';
 import HomesForSaleHero from '../components/HomesForSaleHero';
 import HomesMarketSnapshot from '../components/HomesMarketSnapshot';
 import HomesSearchTips from '../components/HomesSearchTips';
+import HubLinkBand from '../components/HubLinkBand';
+import PageFAQ from '../components/PageFAQ';
 import PropertyCategories from '../components/PropertyCategories';
 import RealScoutSearchSection from '../components/RealScoutSearchSection';
 
 export const metadata = pageMetadata({
-  title: 'Aliante Homes for Sale | Live MLS Listings North Las Vegas 89084',
+  title: 'Aliante Las Vegas Homes for Sale | Live MLS in ZIP 89084',
   description:
-    'Browse Aliante homes for sale on live MLS — Club Aliante, gated villages, golf lots, Sun City 55+. Updates about every 15 minutes. Call (702) 500-1332.',
+    'Aliante Las Vegas homes for sale on live MLS — not a stale portal scrape. Club Aliante, gated villages, golf lots, Sun City 55+. Updates about every 15 minutes. Call (702) 500-1332.',
   path: '/homes-for-sale',
   keywords:
-    'aliante homes for sale, aliante homes, north las vegas 89084 mls, club aliante, sun city aliante',
+    'aliante las vegas homes, aliante homes for sale, aliante las vegas, north las vegas 89084 mls, sun city aliante',
 });
 
 export default function HomesForSale() {
   return (
     <>
       <main className="homes-for-sale-page">
-        {/* Hero Section */}
         <HomesForSaleHero />
 
-        {/* RealScout search: right below hero (primary lead-gen) */}
         <RealScoutSearchSection />
         <CalendlyAfterListings />
 
-        {/* Property Categories */}
         <PropertyCategories />
 
-        {/* Market Snapshot */}
         <HomesMarketSnapshot />
 
-        {/* Search Tips */}
         <HomesSearchTips />
 
-        {/* FAQ Section */}
-        <AlianteFAQ />
+        <HubLinkBand heading="Related Aliante searches people ask next" />
 
-        {/* CTA Section */}
+        <PageFAQ path="/homes-for-sale" title="Aliante Las Vegas homes for sale — FAQ" />
+
         <HomesCTA />
       </main>
     </>

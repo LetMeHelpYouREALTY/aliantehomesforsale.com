@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /search is noindex (tool UI) — omit from sitemap so equity stays on /homes-for-sale.
     {
       url: `${baseUrl}/new-construction`,
-      lastModified: new Date('2026-12-09T00:00:00.000Z'),
+      lastModified: new Date('2026-12-09T06:00:00.000Z'),
       changeFrequency: 'weekly',
       priority: 0.9,
     },
