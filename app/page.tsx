@@ -8,7 +8,7 @@ export const metadata = pageMetadata({
     'Aliante homes for sale in North Las Vegas 89084. Live MLS for Club Aliante, The Prominence, Desert Willows, and Sun City 55+. Call (702) 500-1332.',
   path: '/',
   keywords:
-    'aliante homes for sale, aliante las vegas homes, new homes for sale in aliante las vegas, sun city aliante, aliante real estate, north las vegas 89084',
+    'aliante homes, aliante homes for sale, homes for sale aliante las vegas, new homes for sale in aliante las vegas, sun city aliante, aliante real estate 89084',
 });
 
 export default function Home() {

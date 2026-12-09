@@ -3,7 +3,9 @@ import { pageHero } from '../../lib/content/site-images';
 import { pageMetadata } from '../../lib/seo-utils';
 import BuilderComparison from '../components/BuilderComparison';
 import ConstructionProcess from '../components/ConstructionProcess';
+import ContextualLinks from '../components/ContextualLinks';
 import HowToSchema from '../components/HowToSchema';
+import HubLinkBand from '../components/HubLinkBand';
 import NewConstructionCTA from '../components/NewConstructionCTA';
 import NewConstructionFAQ from '../components/NewConstructionFAQ';
 import NewConstructionHero from '../components/NewConstructionHero';
@@ -48,6 +50,8 @@ export default function NewConstruction() {
           subheading="Independent buyer agency. Confirm live inventory and incentive sheets."
         />
         <WhyWorkWithUs />
+        <ContextualLinks variant="builders" />
+        <HubLinkBand heading="Related Aliante searches people also ask" />
         <NewConstructionFAQ />
         <NewConstructionCTA />
       </main>
