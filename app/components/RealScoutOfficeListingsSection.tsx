@@ -39,7 +39,8 @@ export default function RealScoutOfficeListingsSection() {
           image={siteImages.homesForSale}
           caption="Live MLS cards from this office — confirm city and ZIP on each card"
         />
-        <div className="min-h-[200px] w-full" dangerouslySetInnerHTML={{ __html: widgetMarkup }} />
+        {/* Tall reserved box cuts CLS while RealScout custom element hydrates cards */}
+        <div className="min-h-[420px] w-full" dangerouslySetInnerHTML={{ __html: widgetMarkup }} />
         <p className="mt-6 text-center text-sm text-gray-500">
           Listing data provided via RealScout / Greater Las Vegas Association of REALTORS® MLS.
           Information deemed reliable but not guaranteed. Confirm address, city, and ZIP before you

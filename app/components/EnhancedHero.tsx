@@ -21,11 +21,14 @@ export default function EnhancedHero({
 }: EnhancedHeroProps) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  /** Defer non-LCP slides until after first paint so the hero image wins bandwidth. */
+  const [mountAllSlides, setMountAllSlides] = useState(false);
   const slides = image ? [image] : homeHeroSlides;
   const showControls = slides.length > 1;
 
   const goTo = useCallback(
     (target: number) => {
+      setMountAllSlides(true);
       setIndex((target + slides.length) % slides.length);
     },
     [slides.length]
@@ -42,10 +45,34 @@ export default function EnhancedHero({
   }, []);
 
   useEffect(() => {
-    if (paused || slides.length < 2) return;
+    if (slides.length < 2) return;
+    let cancelled = false;
+    let idleId: number | undefined;
+    let timeoutId: number | undefined;
+    const enableSlides = () => {
+      if (!cancelled) setMountAllSlides(true);
+    };
+    if (typeof window.requestIdleCallback === 'function') {
+      idleId = window.requestIdleCallback(enableSlides, { timeout: 2500 });
+    } else {
+      timeoutId = window.setTimeout(enableSlides, 1200);
+    }
+    return () => {
+      cancelled = true;
+      if (idleId !== undefined && typeof window.cancelIdleCallback === 'function') {
+        window.cancelIdleCallback(idleId);
+      }
+      if (timeoutId !== undefined) window.clearTimeout(timeoutId);
+    };
+  }, [slides.length]);
+
+  useEffect(() => {
+    if (paused || slides.length < 2 || !mountAllSlides) return;
     const id = setInterval(() => setIndex((i) => (i + 1) % slides.length), INTERVAL_MS);
     return () => clearInterval(id);
-  }, [paused, slides.length]);
+  }, [paused, slides.length, mountAllSlides]);
+
+  const visibleSlides = mountAllSlides ? slides : slides.slice(0, 1);
 
   return (
     <AfterHeroListings>
@@ -56,7 +83,7 @@ export default function EnhancedHero({
         onMouseLeave={() => setPaused(false)}
       >
         <div className="absolute inset-0">
-          {slides.map((slide, i) => (
+          {visibleSlides.map((slide, i) => (
             <div
               key={slide.src}
               className="absolute inset-0 transition-opacity duration-1000 ease-in-out"
@@ -85,9 +112,10 @@ export default function EnhancedHero({
           <p className="lux-fade-up text-xs sm:text-sm uppercase tracking-[0.28em] font-semibold text-[var(--lux-champagne)] mb-5">
             Dr. Jan Duffy · BHHS Nevada Properties · S.0197614.LLC
           </p>
+          {/* H1 stays opacity:1 from first paint — fade-up would delay LCP if text wins. */}
           <h1
             id="hero-heading"
-            className="lux-fade-up lux-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white max-w-4xl leading-[0.98] mb-6"
+            className="lux-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white max-w-4xl leading-[0.98] mb-6"
           >
             {title}
           </h1>

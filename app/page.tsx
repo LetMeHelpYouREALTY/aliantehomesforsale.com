@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { pageMetadata } from '../lib/seo-utils';
 import { HomeSectionsBottom, HomeSectionsTop } from './components/HomeSections';
 import LatestNewsSection from './components/LatestNewsSection';
@@ -11,11 +12,25 @@ export const metadata = pageMetadata({
     'aliante homes, aliante homes for sale, homes for sale aliante las vegas, new homes for sale in aliante las vegas, sun city aliante, aliante real estate 89084',
 });
 
+function LatestNewsFallback() {
+  return (
+    <section
+      className="py-16 px-4 bg-[#f7f9fc]"
+      aria-hidden
+      aria-busy="true"
+    >
+      <div className="max-w-7xl mx-auto min-h-[280px]" />
+    </section>
+  );
+}
+
 export default function Home() {
   return (
     <main>
       <HomeSectionsTop />
-      <LatestNewsSection />
+      <Suspense fallback={<LatestNewsFallback />}>
+        <LatestNewsSection />
+      </Suspense>
       <HomeSectionsBottom />
     </main>
   );

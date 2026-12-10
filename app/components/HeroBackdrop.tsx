@@ -16,7 +16,9 @@ export default function HeroBackdrop({ image, priority = true }: HeroBackdropPro
         fill
         sizes="100vw"
         priority={priority}
-        quality={80}
+        fetchPriority={priority ? 'high' : 'auto'}
+        loading={priority ? 'eager' : 'lazy'}
+        quality={75}
         className="object-cover"
       />
       <div
