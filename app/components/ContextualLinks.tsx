@@ -1,11 +1,17 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { type SiteImage, siteImages } from '../../lib/content/site-images';
 import HeadingPhoto from './HeadingPhoto';
 
 interface ContextualLinksProps {
   variant: 'neighborhoods' | 'builders' | 'buying' | 'selling' | 'market';
+}
+
+function pathMatchesHref(pathname: string, href: string): boolean {
+  const pathOnly = href.split('#')[0] || href;
+  return pathname === pathOnly;
 }
 
 type LinkItem = {
@@ -97,6 +103,8 @@ const BANDS: Record<ContextualLinksProps['variant'], Band> = {
 
 export default function ContextualLinks({ variant }: ContextualLinksProps) {
   const band = BANDS[variant];
+  const pathname = usePathname();
+  const visibleLinks = band.links.filter((link) => !pathMatchesHref(pathname, link.href));
 
   return (
     <div className="border border-[var(--lux-mist)] bg-[var(--lux-stone)] p-8 my-12">
@@ -105,7 +113,7 @@ export default function ContextualLinks({ variant }: ContextualLinksProps) {
         {band.heading}
       </h3>
       <div className={band.gridClass}>
-        {band.links.map((link) => (
+        {visibleLinks.map((link) => (
           <Link
             key={link.href}
             href={link.href}

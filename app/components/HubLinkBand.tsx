@@ -1,4 +1,7 @@
+'use client';
+
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 type HubLink = {
   href: string;
@@ -44,11 +47,19 @@ type HubLinkBandProps = {
   links?: HubLink[];
 };
 
+function pathMatchesHref(pathname: string, href: string): boolean {
+  const pathOnly = href.split('#')[0] || href;
+  return pathname === pathOnly;
+}
+
 /** Descriptive internal hub links — builds equity beyond nav/footer chrome. */
 export default function HubLinkBand({
   heading = 'Start with these Aliante 89084 guides',
   links = DEFAULT_LINKS,
 }: HubLinkBandProps) {
+  const pathname = usePathname();
+  const visibleLinks = links.filter((link) => !pathMatchesHref(pathname, link.href));
+
   return (
     <section className="py-14 md:py-20 px-4 bg-[var(--lux-stone)] border-y border-[var(--lux-mist)]">
       <div className="max-w-6xl mx-auto">
@@ -57,7 +68,7 @@ export default function HubLinkBand({
         </p>
         <h2 className="lux-display text-3xl sm:text-4xl text-[var(--lux-ink)] mb-8">{heading}</h2>
         <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {links.map((link) => (
+          {visibleLinks.map((link) => (
             <li key={link.href}>
               <Link
                 href={link.href}
