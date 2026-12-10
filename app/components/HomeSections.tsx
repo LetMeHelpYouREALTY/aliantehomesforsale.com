@@ -1,6 +1,5 @@
 import AgentWelcomeSection from './AgentWelcomeSection';
 import AlianteFAQ from './AlianteFAQ';
-import CalendlyAfterListings from './CalendlyAfterListings';
 import EnhancedHero from './EnhancedHero';
 import EnhancedTrustAuthority from './EnhancedTrustAuthority';
 import FeaturedCommunities from './FeaturedCommunities';
@@ -17,9 +16,9 @@ import TestimonialsSection from './TestimonialsSection';
 export function HomeSectionsTop() {
   return (
     <>
+      {/* EnhancedHero → AfterHeroListings already mounts office MLS + one Calendly strip */}
       <EnhancedHero />
       <RealScoutSearchSection />
-      <CalendlyAfterListings />
       <LuxuryAlianteIntro />
       <HubLinkBand />
       <FeaturedCommunities />

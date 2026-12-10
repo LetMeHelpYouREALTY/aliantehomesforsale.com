@@ -20,7 +20,7 @@ import RealScoutSearchSectionLayout from './components/RealScoutSearchSectionLay
 const display = Cormorant_Garamond({
   variable: '--font-display',
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '600', '700'],
   display: 'swap',
   preload: true,
 });
@@ -121,10 +121,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to main content
         </a>
-        {/* RealScout: load once for all widgets (office-listings, search, etc.) */}
+        {/* RealScout: below-fold widgets — lazyOnload frees LCP bandwidth on / */}
         <Script
           src="https://em.realscout.com/widgets/realscout-web-components.umd.js"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           type="module"
         />
         {/* Calendly: load once for badge + popup buttons */}
